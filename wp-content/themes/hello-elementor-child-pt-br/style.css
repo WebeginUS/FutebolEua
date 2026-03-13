@@ -1,0 +1,206 @@
+/*
+
+Theme Name: Hello Elementor Child
+
+Theme URI: https://elementor.com/hello-theme/
+
+Description: My custom child theme based on Hello Elementor
+
+Author: JK 
+
+Author URI: https://yourwebsite.com
+
+Template: hello-elementor
+
+Version: 1.0.0
+
+Text Domain: hello-elementor-child
+
+*/
+
+/* Your custom CSS goes here */
+
+
+
+
+/* CSS FOR FIXTURE CARD  */
+
+
+.fc-fixtures-card {
+    border-radius: 10px;
+    overflow: hidden;
+    /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); */
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-bottom: 10px;
+	background-color: white;
+}
+
+
+.fc-card-header {
+    display: flex;
+    gap: 10px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.fc-card-header img {
+    max-width: 30px;
+}
+
+.fc-week-title {
+    color: white !important;
+    font-size: 32px !important;
+    font-weight: 900;
+    margin: 0;
+}
+
+.fc-message {
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+
+.fc-fixture-day {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    color: #02357B;
+    font-size: 18px !important;
+}
+
+.fc-fixtures-info {
+    padding: 10px;
+    display: flex;
+    font-size: 12x;
+
+}
+
+.fc-fixtures-info>div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.fc-fixtures-info>div:nth-child(1) {
+    justify-content: flex-end;
+}
+
+.fc-fixtures-info>div:nth-child(2) {
+    justify-content: center;
+}
+
+.fc-fixtures-info>div:nth-child(3) {
+    justify-content: flex-start;
+}
+
+.fc-home-team-name {
+    text-align: end;
+}
+
+.fc-away-team-name {
+    text-align: start;
+}
+
+.fc-home-team-name span {
+    font-size: 12px;
+    font-weight: 500;
+    color: #02357B;
+
+}
+
+.fc-away-team-name span {
+    font-size: 12px;
+    font-weight: 500;
+    color: #02357B;
+
+}
+
+.fc-time span {
+
+    border-radius: 10px;
+    padding: 2px 6px;
+    border: 1px solid #d1d1d1;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.slp-view-more-btn {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.slp-view-more-btn a {
+    color: #02357B;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d1d1;
+}
+
+/* for video shoecode  */
+/* for video shoecode  */
+.acf-custom-video-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+
+
+.acf-video-meta-text {
+    padding: 10px;
+}
+
+.acf-club-video-meta-category {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.acf-club-post-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #003366;
+    text-decoration: none;
+}
+
+.acf-club-post-title:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 991.98px) {
+    .acf-custom-video-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+@media (max-width: 767px) {
+    .acf-custom-video-grid {
+        grid-template-columns:1fr; 
+    }
+}
+.acf-responsive-embed {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.acf-responsive-embed iframe,
+.acf-responsive-embed video,
+.acf-responsive-embed object,
+.acf-responsive-embed embed {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+    border: none;
+}
+
+
+.gtranslate_wrapper{
+  display: none !important;
+}
+
+

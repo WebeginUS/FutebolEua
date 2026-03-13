@@ -1,0 +1,156 @@
+.fa-sportodds-widget p.event {
+	margin-bottom: 0;
+	text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;	
+}
+.fa-sportodds-widget p.event.small-font {
+	font-size: 75%;
+}
+.fa-sportodds-widget-bottom {
+	 margin-top: 5px;
+}
+.fa-sportodds-widget-bottom p {
+	 margin-bottom: 5px;
+}
+.fa-sportodds-widget-bottom p,
+.fa-sportodds-widget-bottom input {
+	font-size: 90%;
+}
+.fa-sportodds-widget .odds {
+	margin-bottom: 0.5em;
+	display: table;
+	width: 99.9999%;
+	white-space: nowrap;
+}
+.fa-sportodds-widget .league-name{
+	font-size: 80%;
+	float:  left;
+}
+.fa-sportodds-widget .league-time{
+	font-size: 80%;
+	float: right;
+}
+.fa-sportodds-widget .odds div {
+	display: table-cell;
+	width:  33.33334%;
+	text-align: right;
+	padding-right: 5%;
+	cursor: pointer;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none; 	
+}
+
+.fa-sportodds-widget .odds div span {
+	padding: 0 5px;
+	font-weight: bold;
+	float: left;
+}
+
+
+.fa-sportodds-widget .icon {
+	padding-right: 6px; 
+	background: url(images/sports_icons_sprite.png) no-repeat;
+	height: 18px;
+	width: 18px;
+	display: inline-block;
+	position: relative;
+	top: 3px;
+}
+#fa-sportodds-betnow {
+	float: right;
+}
+
+.fa-sportodds-widget .icon.b_1,.fa-sportodds-widget .icon.b_1::after{background-position:0 -20px !important}/*soccer*/.fa-sportodds-widget .icon.b_2,.fa-sportodds-widget .icon.b_2::after{background-position:0 -40px !important}/*basketball*/.fa-sportodds-widget .icon.b_3,.fa-sportodds-widget .icon.b_3::after{background-position:0 -100px !important} /*american football*/.fa-sportodds-widget .icon.b_6,.fa-sportodds-widget .icon.b_6::after{background-position:0 -60px !important}/*tennis*/.fa-sportodds-widget .icon.b_7,.fa-sportodds-widget .icon.b_7::after{background-position:0 -120px !important} /*baseball*/.fa-sportodds-widget .icon.b_8,.fa-sportodds-widget .icon.b_8::after{background-position:0 -140px !important} /*ice hokey*/.fa-sportodds-widget .icon.b_9,.fa-sportodds-widget .icon.b_9::after{background-position:0 -780px !important} /*specials*/.fa-sportodds-widget .icon.b_10,.fa-sportodds-widget .icon.b_10::after{background-position:0 -800px !important} /*handball*/.fa-sportodds-widget .icon.b_11,.fa-sportodds-widget .icon.b_11::after{background-position:0 -240px !important} /*rugby league*/.fa-sportodds-widget .icon.b_12,.fa-sportodds-widget .icon.b_12::after{background-position:0 -80px !important}/*golf*/.fa-sportodds-widget .icon.b_13,.fa-sportodds-widget .icon.b_13::after{background-position:0 -180px !important} /*snooker and pool*/.fa-sportodds-widget .icon.b_14,.fa-sportodds-widget .icon.b_14::after{background-position:0 -200px !important} /*motor racing*/.fa-sportodds-widget .icon.b_15,.fa-sportodds-widget .icon.b_15::after{background-position:0 -300px !important} /*darts*/.fa-sportodds-widget .icon.b_16,.fa-sportodds-widget .icon.b_16::after{background-position:0 -320px !important} /*cycling*/.fa-sportodds-widget .icon.b_17,.fa-sportodds-widget .icon.b_17::after{background-position:0 -580px !important} /*Poker*/.fa-sportodds-widget .icon.b_18,.fa-sportodds-widget .icon.b_18::after{background-position:0 -340px !important} /*Speedway*/.fa-sportodds-widget .icon.b_19,.fa-sportodds-widget .icon.b_19::after{background-position:0 -160px !important} /*voleyball*/.fa-sportodds-widget .icon.b_20,.fa-sportodds-widget .icon.b_20::after{background-position:0 -360px !important} /*boxing*/.fa-sportodds-widget .icon.b_21,.fa-sportodds-widget .icon.b_21::after{background-position:0 -380px !important} /*athletics*/.fa-sportodds-widget .icon.b_22,.fa-sportodds-widget .icon.b_59,.fa-sportodds-widget .icon.b_22::after,.fa-sportodds-widget .icon.b_59::after{background-position:0 -400px !important} /*cricket*/.fa-sportodds-widget .icon.b_23,.fa-sportodds-widget .icon.b_23::after{background-position:0 -420px !important} /*hokey*/.fa-sportodds-widget .icon.b_24,.fa-sportodds-widget .icon.b_24::after{background-position:0 -440px !important} /*floorball*/.fa-sportodds-widget .icon.b_25,.fa-sportodds-widget .icon.b_25::after{background-position:0 -460px !important} /*futsal*/.fa-sportodds-widget .icon.b_26,.fa-sportodds-widget .icon.b_26::after{background-position:0 -480px !important} /*table tennis*/.fa-sportodds-widget .icon.b_27,.fa-sportodds-widget .icon.b_27::after{background-position:0 -840px !important} /*bowls*/.fa-sportodds-widget .icon.b_28,.fa-sportodds-widget .icon.b_28::after{background-position:0 -500px !important} /*winter sports*/.fa-sportodds-widget .icon.b_29,.fa-sportodds-widget .icon.b_29::after{background-position:0 -860px !important} /*hurling*/.fa-sportodds-widget .icon.b_30,.fa-sportodds-widget .icon.b_30::after{background-position:0 -880px !important} /*sailing*/.fa-sportodds-widget .icon.b_31,.fa-sportodds-widget .icon.b_31::after{background-position:0 -520px !important} /*water polo*/.fa-sportodds-widget .icon.b_32,.fa-sportodds-widget .icon.b_32::after{background-position:0 -540px !important} /*beach volleyball*/.fa-sportodds-widget .icon.b_33,.fa-sportodds-widget .icon.b_33::after{background-position:0 -900px !important} /*beach soccer*/.fa-sportodds-widget .icon.b_34,.fa-sportodds-widget .icon.b_34::after{background-position:0 -601px !important} /*badminton*/.fa-sportodds-widget .icon.b_35,.fa-sportodds-widget .icon.b_35::after{background-position:0 -220px !important} /*rugby union*/.fa-sportodds-widget .icon.b_36,.fa-sportodds-widget .icon.b_36::after{background-position:0 -920px !important} /*trotting*/.fa-sportodds-widget .icon.b_37,.fa-sportodds-widget .icon.b_37::after{background-position:0 -940px !important} /*curling*/.fa-sportodds-widget .icon.b_38,.fa-sportodds-widget .icon.b_38::after{background-position:0 -760px !important} /*olympic games*/.fa-sportodds-widget .icon.b_39,.fa-sportodds-widget .icon.b_39::after{background-position:0 -420px !important} /*bandy*/.fa-sportodds-widget .icon.b_40,.fa-sportodds-widget .icon.b_40::after{background-position:0 -980px !important} /*beach handball*/.fa-sportodds-widget .icon.b_41,.fa-sportodds-widget .icon.b_41::after{background-position:0 -560px !important} /*aussie rules*/.fa-sportodds-widget .icon.b_42,.fa-sportodds-widget .icon.b_42::after{background-position:0 -760px !important} /*winter olympic*/.fa-sportodds-widget .icon.b_43,.fa-sportodds-widget .icon.b_43::after{background-position:0 -820px !important} /*mma*/.fa-sportodds-widget .icon.b_44,.fa-sportodds-widget .icon.b_44::after{background-position:0 -1000px !important}/*shooting*/.fa-sportodds-widget .icon.b_45,.fa-sportodds-widget .icon.b_45::after{background-position:0 -660px !important} /*swimming*/.fa-sportodds-widget .icon.b_46,.fa-sportodds-widget .icon.b_46::after{background-position:0 -680px !important} /*gymnastics*/.fa-sportodds-widget .icon.b_47,.fa-sportodds-widget .icon.b_47::after{background-position:0 -700px !important} /*rowing*/.fa-sportodds-widget .icon.b_48,.fa-sportodds-widget .icon.b_48::after{background-position:0 -720px !important} /*triathlon*/.fa-sportodds-widget .icon.b_49,.fa-sportodds-widget .icon.b_49::after{background-position:0 -740px !important} /*kayak*/.fa-sportodds-widget .icon.b_50,.fa-sportodds-widget .icon.b_50::after{background-position:0 -1020px !important}/*judo*/.fa-sportodds-widget .icon.b_51,.fa-sportodds-widget .icon.b_51::after{background-position:0 -1040px !important}/*wrestling*/.fa-sportodds-widget .icon.b_52,.fa-sportodds-widget .icon.b_52::after{background-position:0 -640px !important} /*archery*/.fa-sportodds-widget .icon.b_53,.fa-sportodds-widget .icon.b_53::after{background-position:0 -660px !important} /*diving*/.fa-sportodds-widget .icon.b_54,.fa-sportodds-widget .icon.b_54::after{background-position:0 -1060px !important}/*equestrian*/.fa-sportodds-widget .icon.b_55,.fa-sportodds-widget .icon.b_55::after{background-position:0 -1120px !important}/*fencing*/.fa-sportodds-widget .icon.b_56,.fa-sportodds-widget .icon.b_56::after{background-position:0 -1100px !important}/*modern penthathlon*/.fa-sportodds-widget .icon.b_57,.fa-sportodds-widget .icon.b_57::after{background-position:0 -620px !important} /*taekwondo*/.fa-sportodds-widget .icon.b_58,.fa-sportodds-widget .icon.b_58::after{background-position:0 -1080px !important}/*weightlifting*/.fa-sportodds-widget .icon.b_60,.fa-sportodds-widget .icon.b_60::after{background-position:0 -1185px !important}/*surfing*/.fa-sportodds-widget .icon.b_61,.fa-sportodds-widget .icon.b_61::after{background-position:0 -1139px !important}/*horse racing*/.fa-sportodds-widget .icon.b_62,.fa-sportodds-widget .icon.b_62::after{background-position:0 -1162px !important}/*virtual sport*/.fa-sportodds-widget .icon.b_63,.fa-sportodds-widget .icon.b_63::after{background-position:0 -1204px !important}/*netball*/.fa-sportodds-widget .icon.b_64,.fa-sportodds-widget .icon.b_64::after{background-position:0 -1226px !important}/*e-sports*/.fa-sportodds-widget .icon.b_65,.fa-sportodds-widget .icon.b_65::after{background-position:0 -1246px !important}/* Chess */.fa-sportodds-widget .icon.b_66,.fa-sportodds-widget .icon.b_66::after{background-position:0 -1266px !important}/* Greyhounds */.fa-sportodds-widget .icon.b_67,.fa-sportodds-widget .icon.b_67::after{background-position:0 -1309px !important}/* Gaelic Football */.fa-sportodds-widget .icon.b_68,.fa-sportodds-widget .icon.b_68::after{background-position:0 -1288px !important}/* Gaelic Hurling */.other,.other::after{background-position:0 -260px !important}
+
+.fa-sportodds-widget-logo {
+	text-align: center;
+}
+
+.fa-sportodds-widget-logo .widget-logo{
+	width: 8em;
+	height: auto;
+}
+
+/* THEMES */
+.fa-sportodds-widget.dark .odds {
+	border: 1px solid black;
+}
+.fa-sportodds-widget.dark .odds {
+	border: 1px solid black;
+}
+
+.fa-sportodds-widget.light .odds {
+	border: 1px solid white;
+}
+
+.fa-sportodds-widget.dark .odds .draw {
+	border-left: 1px solid black;
+	border-right: 1px solid black;
+}
+
+.fa-sportodds-widget.dark .odds .draw {
+	border-left: 1px solid black;
+	border-right: 1px solid black;
+}
+.fa-sportodds-widget.dark .odds .right-border {
+	border-right: 1px solid black;
+}
+.fa-sportodds-widget.light .odds .right-border {
+	border-right: 1px solid white;
+}
+.fa-sportodds-widget.light .odds .draw{
+	border-left: 1px solid white;
+	border-right: 1px solid white;
+}
+
+.fa-sportodds-widget.dark .odds div:hover,
+.fa-sportodds-widget.dark .odds div.active {
+	background-color: black;
+	color: white;
+}
+.fa-sportodds-widget.light .odds div:hover,
+.fa-sportodds-widget.light .odds div.active {
+	background-color: white;
+	color: black;
+}
+.fa-sportodds-widget.dark #fa-sportodds-betnow {
+	background-color: black;
+	color: white;
+	border: 1px solid rgba(0,0,0,0.5);
+	padding: 0.25em 0.5em;
+}
+.fa-sportodds-widget.dark #fa-sportodds-betnow:hover {
+	background-color: rgba(0,0,0,0.75);
+}
+.fa-sportodds-widget.light #fa-sportodds-betnow {
+	background-color: white;
+	color: black;
+	border: 1px solid rgba(255,255,255,0.5);
+	padding: 0.25em 0.5em;
+}
+.fa-sportodds-widget.light #fa-sportodds-betnow:hover {
+	background-color: rgba(255,255,255,0.75);
+}
+.fa-sportodds-widget #fa-sportodds-stake {
+	background-color: rgba(0,0,0,0);
+	border: 1px solid rgba(0,0,0,0);
+	padding: 0.25em;
+	max-width: 4em;
+}
+.fa-sportodds-widget.light #fa-sportodds-stake {
+	color: white;
+}
+.fa-sportodds-widget.light #fa-sportodds-stake:hover {
+	border: 1px solid rgba(255,255,255,0.5);
+}
+.fa-sportodds-widget.dark #fa-sportodds-stake {
+	color: black;
+}
+.fa-sportodds-widget.dark #fa-sportodds-stake:hover {
+	border: 1px solid rgba(0,0,0,0.5);
+}

@@ -1,0 +1,124 @@
+.cpt-comptetion-conatiner {
+    margin-top: 80px;
+    padding: 20px;
+}
+
+.cpt-button-container {
+
+    text-align: center;
+}
+
+.cpt-buy-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 28px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-bottom: 50px;
+}
+
+.cpt-buy-btn:hover {
+    background-color: #333;
+}
+
+/* .cpt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cpt-card {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #000;
+} */
+
+
+.cpt-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.cpt-card {
+    width: calc(33.333% - 10px);
+    /* 3 cards per row */
+    background-color: #000;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 991px) {
+    .cpt-card {
+        width: calc(50% - 10px);
+    }
+}
+
+/* Small screens (phones) */
+@media (max-width: 600px) {
+    .cpt-card {
+        width: 100%;
+    }
+}
+
+
+.cpt-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+
+.cpt-card-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 24px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+    color: #fff;
+    text-align: left;
+}
+
+.cpt-card-text h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    color: white !important;
+}
+
+
+@media (max-width: 600px) {
+    .cpt-card img {
+        height: 200px;
+    }
+
+    .cpt-card-text {
+        padding: 16px;
+    }
+
+    .cpt-card-text h3 {
+        font-size: 18px;
+    }
+}
+
+
+.cpt-more-comptetion-heading h1 {
+    padding-left: 20px;
+    margin-top: 22px;
+}

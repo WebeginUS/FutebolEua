@@ -1,0 +1,639 @@
+Log created: 2024-12-10 19:08:51
+Type: transfer
+[2024-12-10 19:08:51][notice]server info fcgi:Off max execution time: 300 wp version:6.7.1 php version:8.1.29 db version:10.11.10 php ini:safe_mode: memory_limit:1024M memory_get_usage:4.55 MB memory_get_peak_usage:4.80 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2024-12-10 19:08:51][notice]Connect site success
+[2024-12-10 19:08:57][notice]start upload.
+[2024-12-10 19:08:57][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:0 B
+[2024-12-10 19:08:57][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:2097152
+[2024-12-10 19:08:57][notice]continue size:2097152 size1:154536459
+[2024-12-10 19:09:02][notice]start upload.
+[2024-12-10 19:09:02][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:2 MB
+[2024-12-10 19:09:02][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:4194304
+[2024-12-10 19:09:02][notice]continue size:4194304 size1:154536459
+[2024-12-10 19:09:06][notice]start upload.
+[2024-12-10 19:09:06][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:4 MB
+[2024-12-10 19:09:06][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:6291456
+[2024-12-10 19:09:06][notice]continue size:6291456 size1:154536459
+[2024-12-10 19:09:11][notice]start upload.
+[2024-12-10 19:09:11][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:6 MB
+[2024-12-10 19:09:11][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:8388608
+[2024-12-10 19:09:11][notice]continue size:8388608 size1:154536459
+[2024-12-10 19:09:15][notice]start upload.
+[2024-12-10 19:09:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:8 MB
+[2024-12-10 19:09:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:10485760
+[2024-12-10 19:09:15][notice]continue size:10485760 size1:154536459
+[2024-12-10 19:09:20][notice]start upload.
+[2024-12-10 19:09:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:10 MB
+[2024-12-10 19:09:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:12582912
+[2024-12-10 19:09:20][notice]continue size:12582912 size1:154536459
+[2024-12-10 19:09:24][notice]start upload.
+[2024-12-10 19:09:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:12 MB
+[2024-12-10 19:09:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:14680064
+[2024-12-10 19:09:24][notice]continue size:14680064 size1:154536459
+[2024-12-10 19:09:29][notice]start upload.
+[2024-12-10 19:09:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:14 MB
+[2024-12-10 19:09:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:16777216
+[2024-12-10 19:09:29][notice]continue size:16777216 size1:154536459
+[2024-12-10 19:09:33][notice]start upload.
+[2024-12-10 19:09:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:16 MB
+[2024-12-10 19:09:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:18874368
+[2024-12-10 19:09:33][notice]continue size:18874368 size1:154536459
+[2024-12-10 19:09:38][notice]start upload.
+[2024-12-10 19:09:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:18 MB
+[2024-12-10 19:09:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:20971520
+[2024-12-10 19:09:38][notice]continue size:20971520 size1:154536459
+[2024-12-10 19:09:42][notice]start upload.
+[2024-12-10 19:09:42][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:20 MB
+[2024-12-10 19:09:42][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:23068672
+[2024-12-10 19:09:42][notice]continue size:23068672 size1:154536459
+[2024-12-10 19:09:47][notice]start upload.
+[2024-12-10 19:09:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:22 MB
+[2024-12-10 19:09:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:25165824
+[2024-12-10 19:09:47][notice]continue size:25165824 size1:154536459
+[2024-12-10 19:09:51][notice]start upload.
+[2024-12-10 19:09:51][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:24 MB
+[2024-12-10 19:09:51][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:27262976
+[2024-12-10 19:09:51][notice]continue size:27262976 size1:154536459
+[2024-12-10 19:09:56][notice]start upload.
+[2024-12-10 19:09:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:26 MB
+[2024-12-10 19:09:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:29360128
+[2024-12-10 19:09:56][notice]continue size:29360128 size1:154536459
+[2024-12-10 19:10:00][notice]start upload.
+[2024-12-10 19:10:00][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:28 MB
+[2024-12-10 19:10:00][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:31457280
+[2024-12-10 19:10:00][notice]continue size:31457280 size1:154536459
+[2024-12-10 19:10:05][notice]start upload.
+[2024-12-10 19:10:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:30 MB
+[2024-12-10 19:10:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:33554432
+[2024-12-10 19:10:05][notice]continue size:33554432 size1:154536459
+[2024-12-10 19:10:17][notice]Connect site success
+[2024-12-10 19:10:23][notice]start upload.
+[2024-12-10 19:10:23][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:32 MB
+[2024-12-10 19:10:23][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:35651584
+[2024-12-10 19:10:23][notice]continue size:35651584 size1:154536459
+[2024-12-10 19:10:27][notice]start upload.
+[2024-12-10 19:10:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:34 MB
+[2024-12-10 19:10:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:37748736
+[2024-12-10 19:10:27][notice]continue size:37748736 size1:154536459
+[2024-12-10 19:10:32][notice]start upload.
+[2024-12-10 19:10:32][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:36 MB
+[2024-12-10 19:10:32][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:39845888
+[2024-12-10 19:10:32][notice]continue size:39845888 size1:154536459
+[2024-12-10 19:10:37][notice]start upload.
+[2024-12-10 19:10:37][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:38 MB
+[2024-12-10 19:10:37][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:41943040
+[2024-12-10 19:10:37][notice]continue size:41943040 size1:154536459
+[2024-12-10 19:10:41][notice]start upload.
+[2024-12-10 19:10:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:40 MB
+[2024-12-10 19:10:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:44040192
+[2024-12-10 19:10:41][notice]continue size:44040192 size1:154536459
+[2024-12-10 19:10:46][notice]start upload.
+[2024-12-10 19:10:46][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:42 MB
+[2024-12-10 19:10:46][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:46137344
+[2024-12-10 19:10:46][notice]continue size:46137344 size1:154536459
+[2024-12-10 19:10:50][notice]start upload.
+[2024-12-10 19:10:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:44 MB
+[2024-12-10 19:10:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:48234496
+[2024-12-10 19:10:50][notice]continue size:48234496 size1:154536459
+[2024-12-10 19:10:55][notice]start upload.
+[2024-12-10 19:10:55][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:46 MB
+[2024-12-10 19:10:55][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:50331648
+[2024-12-10 19:10:55][notice]continue size:50331648 size1:154536459
+[2024-12-10 19:10:59][notice]start upload.
+[2024-12-10 19:10:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:48 MB
+[2024-12-10 19:10:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:52428800
+[2024-12-10 19:10:59][notice]continue size:52428800 size1:154536459
+[2024-12-10 19:11:04][notice]start upload.
+[2024-12-10 19:11:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:50 MB
+[2024-12-10 19:11:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:54525952
+[2024-12-10 19:11:04][notice]continue size:54525952 size1:154536459
+[2024-12-10 19:11:09][notice]start upload.
+[2024-12-10 19:11:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:52 MB
+[2024-12-10 19:11:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:56623104
+[2024-12-10 19:11:09][notice]continue size:56623104 size1:154536459
+[2024-12-10 19:11:13][notice]start upload.
+[2024-12-10 19:11:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:54 MB
+[2024-12-10 19:11:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:58720256
+[2024-12-10 19:11:13][notice]continue size:58720256 size1:154536459
+[2024-12-10 19:11:18][notice]start upload.
+[2024-12-10 19:11:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:56 MB
+[2024-12-10 19:11:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:60817408
+[2024-12-10 19:11:18][notice]continue size:60817408 size1:154536459
+[2024-12-10 19:11:22][notice]start upload.
+[2024-12-10 19:11:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:58 MB
+[2024-12-10 19:11:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:62914560
+[2024-12-10 19:11:22][notice]continue size:62914560 size1:154536459
+[2024-12-10 19:11:26][notice]start upload.
+[2024-12-10 19:11:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:60 MB
+[2024-12-10 19:11:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:65011712
+[2024-12-10 19:11:26][notice]continue size:65011712 size1:154536459
+[2024-12-10 19:11:31][notice]start upload.
+[2024-12-10 19:11:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:62 MB
+[2024-12-10 19:11:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:67108864
+[2024-12-10 19:11:31][notice]continue size:67108864 size1:154536459
+[2024-12-10 19:11:36][notice]start upload.
+[2024-12-10 19:11:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:64 MB
+[2024-12-10 19:11:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:69206016
+[2024-12-10 19:11:36][notice]continue size:69206016 size1:154536459
+[2024-12-10 19:11:40][notice]start upload.
+[2024-12-10 19:11:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:66 MB
+[2024-12-10 19:11:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:71303168
+[2024-12-10 19:11:40][notice]continue size:71303168 size1:154536459
+[2024-12-10 19:11:45][notice]start upload.
+[2024-12-10 19:11:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:68 MB
+[2024-12-10 19:11:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:73400320
+[2024-12-10 19:11:45][notice]continue size:73400320 size1:154536459
+[2024-12-10 19:11:49][notice]start upload.
+[2024-12-10 19:11:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:70 MB
+[2024-12-10 19:11:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:75497472
+[2024-12-10 19:11:49][notice]continue size:75497472 size1:154536459
+[2024-12-10 19:11:54][notice]start upload.
+[2024-12-10 19:11:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:72 MB
+[2024-12-10 19:11:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:77594624
+[2024-12-10 19:11:54][notice]continue size:77594624 size1:154536459
+[2024-12-10 19:11:58][notice]start upload.
+[2024-12-10 19:11:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:74 MB
+[2024-12-10 19:11:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:79691776
+[2024-12-10 19:11:58][notice]continue size:79691776 size1:154536459
+[2024-12-10 19:12:03][notice]start upload.
+[2024-12-10 19:12:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:76 MB
+[2024-12-10 19:12:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:81788928
+[2024-12-10 19:12:03][notice]continue size:81788928 size1:154536459
+[2024-12-10 19:12:07][notice]start upload.
+[2024-12-10 19:12:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:78 MB
+[2024-12-10 19:12:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:83886080
+[2024-12-10 19:12:07][notice]continue size:83886080 size1:154536459
+[2024-12-10 19:12:12][notice]start upload.
+[2024-12-10 19:12:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:80 MB
+[2024-12-10 19:12:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:85983232
+[2024-12-10 19:12:12][notice]continue size:85983232 size1:154536459
+[2024-12-10 19:12:17][notice]start upload.
+[2024-12-10 19:12:17][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:82 MB
+[2024-12-10 19:12:17][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:88080384
+[2024-12-10 19:12:17][notice]continue size:88080384 size1:154536459
+[2024-12-10 19:12:30][notice]Connect site success
+[2024-12-10 19:12:36][notice]start upload.
+[2024-12-10 19:12:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:84 MB
+[2024-12-10 19:12:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:90177536
+[2024-12-10 19:12:36][notice]continue size:90177536 size1:154536459
+[2024-12-10 19:12:40][notice]start upload.
+[2024-12-10 19:12:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:86 MB
+[2024-12-10 19:12:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:92274688
+[2024-12-10 19:12:40][notice]continue size:92274688 size1:154536459
+[2024-12-10 19:12:45][notice]start upload.
+[2024-12-10 19:12:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:88 MB
+[2024-12-10 19:12:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:94371840
+[2024-12-10 19:12:45][notice]continue size:94371840 size1:154536459
+[2024-12-10 19:12:49][notice]start upload.
+[2024-12-10 19:12:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:90 MB
+[2024-12-10 19:12:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:96468992
+[2024-12-10 19:12:49][notice]continue size:96468992 size1:154536459
+[2024-12-10 19:12:54][notice]start upload.
+[2024-12-10 19:12:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:92 MB
+[2024-12-10 19:12:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:98566144
+[2024-12-10 19:12:54][notice]continue size:98566144 size1:154536459
+[2024-12-10 19:12:59][notice]start upload.
+[2024-12-10 19:12:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:94 MB
+[2024-12-10 19:12:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:100663296
+[2024-12-10 19:12:59][notice]continue size:100663296 size1:154536459
+[2024-12-10 19:13:04][notice]start upload.
+[2024-12-10 19:13:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:96 MB
+[2024-12-10 19:13:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:102760448
+[2024-12-10 19:13:04][notice]continue size:102760448 size1:154536459
+[2024-12-10 19:13:08][notice]start upload.
+[2024-12-10 19:13:08][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:98 MB
+[2024-12-10 19:13:08][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:104857600
+[2024-12-10 19:13:08][notice]continue size:104857600 size1:154536459
+[2024-12-10 19:13:13][notice]start upload.
+[2024-12-10 19:13:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:100 MB
+[2024-12-10 19:13:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:106954752
+[2024-12-10 19:13:13][notice]continue size:106954752 size1:154536459
+[2024-12-10 19:13:18][notice]start upload.
+[2024-12-10 19:13:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:102 MB
+[2024-12-10 19:13:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:109051904
+[2024-12-10 19:13:18][notice]continue size:109051904 size1:154536459
+[2024-12-10 19:13:22][notice]start upload.
+[2024-12-10 19:13:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:104 MB
+[2024-12-10 19:13:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:111149056
+[2024-12-10 19:13:22][notice]continue size:111149056 size1:154536459
+[2024-12-10 19:13:27][notice]start upload.
+[2024-12-10 19:13:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:106 MB
+[2024-12-10 19:13:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:113246208
+[2024-12-10 19:13:27][notice]continue size:113246208 size1:154536459
+[2024-12-10 19:13:31][notice]start upload.
+[2024-12-10 19:13:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:108 MB
+[2024-12-10 19:13:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:115343360
+[2024-12-10 19:13:31][notice]continue size:115343360 size1:154536459
+[2024-12-10 19:13:36][notice]start upload.
+[2024-12-10 19:13:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:110 MB
+[2024-12-10 19:13:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:117440512
+[2024-12-10 19:13:36][notice]continue size:117440512 size1:154536459
+[2024-12-10 19:13:40][notice]start upload.
+[2024-12-10 19:13:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:112 MB
+[2024-12-10 19:13:40][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:119537664
+[2024-12-10 19:13:40][notice]continue size:119537664 size1:154536459
+[2024-12-10 19:13:45][notice]start upload.
+[2024-12-10 19:13:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:114 MB
+[2024-12-10 19:13:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:121634816
+[2024-12-10 19:13:45][notice]continue size:121634816 size1:154536459
+[2024-12-10 19:13:49][notice]start upload.
+[2024-12-10 19:13:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:116 MB
+[2024-12-10 19:13:49][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:123731968
+[2024-12-10 19:13:49][notice]continue size:123731968 size1:154536459
+[2024-12-10 19:13:54][notice]start upload.
+[2024-12-10 19:13:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:118 MB
+[2024-12-10 19:13:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:125829120
+[2024-12-10 19:13:54][notice]continue size:125829120 size1:154536459
+[2024-12-10 19:13:58][notice]start upload.
+[2024-12-10 19:13:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:120 MB
+[2024-12-10 19:13:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:127926272
+[2024-12-10 19:13:58][notice]continue size:127926272 size1:154536459
+[2024-12-10 19:14:03][notice]start upload.
+[2024-12-10 19:14:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:122 MB
+[2024-12-10 19:14:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:130023424
+[2024-12-10 19:14:03][notice]continue size:130023424 size1:154536459
+[2024-12-10 19:14:07][notice]start upload.
+[2024-12-10 19:14:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:124 MB
+[2024-12-10 19:14:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:132120576
+[2024-12-10 19:14:07][notice]continue size:132120576 size1:154536459
+[2024-12-10 19:14:12][notice]start upload.
+[2024-12-10 19:14:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:126 MB
+[2024-12-10 19:14:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:134217728
+[2024-12-10 19:14:12][notice]continue size:134217728 size1:154536459
+[2024-12-10 19:14:17][notice]start upload.
+[2024-12-10 19:14:17][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:128 MB
+[2024-12-10 19:14:17][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:136314880
+[2024-12-10 19:14:17][notice]continue size:136314880 size1:154536459
+[2024-12-10 19:14:21][notice]start upload.
+[2024-12-10 19:14:21][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:130 MB
+[2024-12-10 19:14:21][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:138412032
+[2024-12-10 19:14:21][notice]continue size:138412032 size1:154536459
+[2024-12-10 19:14:26][notice]start upload.
+[2024-12-10 19:14:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:132 MB
+[2024-12-10 19:14:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:140509184
+[2024-12-10 19:14:26][notice]continue size:140509184 size1:154536459
+[2024-12-10 19:14:30][notice]start upload.
+[2024-12-10 19:14:30][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:134 MB
+[2024-12-10 19:14:30][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:142606336
+[2024-12-10 19:14:30][notice]continue size:142606336 size1:154536459
+[2024-12-10 19:14:41][notice]Connect site success
+[2024-12-10 19:14:47][notice]start upload.
+[2024-12-10 19:14:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:136 MB
+[2024-12-10 19:14:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:144703488
+[2024-12-10 19:14:47][notice]continue size:144703488 size1:154536459
+[2024-12-10 19:14:51][notice]start upload.
+[2024-12-10 19:14:51][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:138 MB
+[2024-12-10 19:14:51][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:146800640
+[2024-12-10 19:14:51][notice]continue size:146800640 size1:154536459
+[2024-12-10 19:14:56][notice]start upload.
+[2024-12-10 19:14:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:140 MB
+[2024-12-10 19:14:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:148897792
+[2024-12-10 19:14:56][notice]continue size:148897792 size1:154536459
+[2024-12-10 19:15:00][notice]start upload.
+[2024-12-10 19:15:00][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:142 MB
+[2024-12-10 19:15:00][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:150994944
+[2024-12-10 19:15:00][notice]continue size:150994944 size1:154536459
+[2024-12-10 19:15:05][notice]start upload.
+[2024-12-10 19:15:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:144 MB
+[2024-12-10 19:15:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:153092096
+[2024-12-10 19:15:05][notice]continue size:153092096 size1:154536459
+[2024-12-10 19:15:09][notice]start upload.
+[2024-12-10 19:15:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip offset:146 MB
+[2024-12-10 19:15:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip success size:154536459
+[2024-12-10 19:15:10][notice]rename temp file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip to new name:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid-8609a3071642b_2024-12-10-19-08_backup_all.part001.zip
+[2024-12-10 19:15:16][notice]start upload.
+[2024-12-10 19:15:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:0 B
+[2024-12-10 19:15:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:2097152
+[2024-12-10 19:15:16][notice]continue size:2097152 size1:173849826
+[2024-12-10 19:15:20][notice]start upload.
+[2024-12-10 19:15:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:2 MB
+[2024-12-10 19:15:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:4194304
+[2024-12-10 19:15:20][notice]continue size:4194304 size1:173849826
+[2024-12-10 19:15:25][notice]start upload.
+[2024-12-10 19:15:25][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:4 MB
+[2024-12-10 19:15:25][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:6291456
+[2024-12-10 19:15:25][notice]continue size:6291456 size1:173849826
+[2024-12-10 19:15:29][notice]start upload.
+[2024-12-10 19:15:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:6 MB
+[2024-12-10 19:15:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:8388608
+[2024-12-10 19:15:29][notice]continue size:8388608 size1:173849826
+[2024-12-10 19:15:34][notice]start upload.
+[2024-12-10 19:15:34][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:8 MB
+[2024-12-10 19:15:34][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:10485760
+[2024-12-10 19:15:34][notice]continue size:10485760 size1:173849826
+[2024-12-10 19:15:38][notice]start upload.
+[2024-12-10 19:15:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:10 MB
+[2024-12-10 19:15:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:12582912
+[2024-12-10 19:15:38][notice]continue size:12582912 size1:173849826
+[2024-12-10 19:15:43][notice]start upload.
+[2024-12-10 19:15:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:12 MB
+[2024-12-10 19:15:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:14680064
+[2024-12-10 19:15:43][notice]continue size:14680064 size1:173849826
+[2024-12-10 19:15:47][notice]start upload.
+[2024-12-10 19:15:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:14 MB
+[2024-12-10 19:15:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:16777216
+[2024-12-10 19:15:47][notice]continue size:16777216 size1:173849826
+[2024-12-10 19:15:52][notice]start upload.
+[2024-12-10 19:15:52][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:16 MB
+[2024-12-10 19:15:52][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:18874368
+[2024-12-10 19:15:52][notice]continue size:18874368 size1:173849826
+[2024-12-10 19:15:56][notice]start upload.
+[2024-12-10 19:15:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:18 MB
+[2024-12-10 19:15:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:20971520
+[2024-12-10 19:15:56][notice]continue size:20971520 size1:173849826
+[2024-12-10 19:16:01][notice]start upload.
+[2024-12-10 19:16:01][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:20 MB
+[2024-12-10 19:16:01][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:23068672
+[2024-12-10 19:16:01][notice]continue size:23068672 size1:173849826
+[2024-12-10 19:16:05][notice]start upload.
+[2024-12-10 19:16:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:22 MB
+[2024-12-10 19:16:05][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:25165824
+[2024-12-10 19:16:05][notice]continue size:25165824 size1:173849826
+[2024-12-10 19:16:10][notice]start upload.
+[2024-12-10 19:16:10][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:24 MB
+[2024-12-10 19:16:10][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:27262976
+[2024-12-10 19:16:10][notice]continue size:27262976 size1:173849826
+[2024-12-10 19:16:15][notice]start upload.
+[2024-12-10 19:16:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:26 MB
+[2024-12-10 19:16:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:29360128
+[2024-12-10 19:16:15][notice]continue size:29360128 size1:173849826
+[2024-12-10 19:16:19][notice]start upload.
+[2024-12-10 19:16:19][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:28 MB
+[2024-12-10 19:16:19][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:31457280
+[2024-12-10 19:16:19][notice]continue size:31457280 size1:173849826
+[2024-12-10 19:16:24][notice]start upload.
+[2024-12-10 19:16:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:30 MB
+[2024-12-10 19:16:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:33554432
+[2024-12-10 19:16:24][notice]continue size:33554432 size1:173849826
+[2024-12-10 19:16:28][notice]start upload.
+[2024-12-10 19:16:28][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:32 MB
+[2024-12-10 19:16:28][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:35651584
+[2024-12-10 19:16:28][notice]continue size:35651584 size1:173849826
+[2024-12-10 19:16:33][notice]start upload.
+[2024-12-10 19:16:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:34 MB
+[2024-12-10 19:16:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:37748736
+[2024-12-10 19:16:33][notice]continue size:37748736 size1:173849826
+[2024-12-10 19:16:37][notice]start upload.
+[2024-12-10 19:16:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:36 MB
+[2024-12-10 19:16:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:39845888
+[2024-12-10 19:16:38][notice]continue size:39845888 size1:173849826
+[2024-12-10 19:16:52][notice]Connect site success
+[2024-12-10 19:16:58][notice]start upload.
+[2024-12-10 19:16:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:38 MB
+[2024-12-10 19:16:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:41943040
+[2024-12-10 19:16:58][notice]continue size:41943040 size1:173849826
+[2024-12-10 19:17:02][notice]start upload.
+[2024-12-10 19:17:02][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:40 MB
+[2024-12-10 19:17:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:44040192
+[2024-12-10 19:17:03][notice]continue size:44040192 size1:173849826
+[2024-12-10 19:17:07][notice]start upload.
+[2024-12-10 19:17:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:42 MB
+[2024-12-10 19:17:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:46137344
+[2024-12-10 19:17:07][notice]continue size:46137344 size1:173849826
+[2024-12-10 19:17:12][notice]start upload.
+[2024-12-10 19:17:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:44 MB
+[2024-12-10 19:17:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:48234496
+[2024-12-10 19:17:12][notice]continue size:48234496 size1:173849826
+[2024-12-10 19:17:16][notice]start upload.
+[2024-12-10 19:17:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:46 MB
+[2024-12-10 19:17:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:50331648
+[2024-12-10 19:17:16][notice]continue size:50331648 size1:173849826
+[2024-12-10 19:17:21][notice]start upload.
+[2024-12-10 19:17:21][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:48 MB
+[2024-12-10 19:17:21][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:52428800
+[2024-12-10 19:17:21][notice]continue size:52428800 size1:173849826
+[2024-12-10 19:17:26][notice]start upload.
+[2024-12-10 19:17:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:50 MB
+[2024-12-10 19:17:26][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:54525952
+[2024-12-10 19:17:26][notice]continue size:54525952 size1:173849826
+[2024-12-10 19:17:30][notice]start upload.
+[2024-12-10 19:17:30][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:52 MB
+[2024-12-10 19:17:30][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:56623104
+[2024-12-10 19:17:30][notice]continue size:56623104 size1:173849826
+[2024-12-10 19:17:35][notice]start upload.
+[2024-12-10 19:17:35][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:54 MB
+[2024-12-10 19:17:35][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:58720256
+[2024-12-10 19:17:35][notice]continue size:58720256 size1:173849826
+[2024-12-10 19:17:39][notice]start upload.
+[2024-12-10 19:17:39][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:56 MB
+[2024-12-10 19:17:39][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:60817408
+[2024-12-10 19:17:39][notice]continue size:60817408 size1:173849826
+[2024-12-10 19:17:44][notice]start upload.
+[2024-12-10 19:17:44][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:58 MB
+[2024-12-10 19:17:44][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:62914560
+[2024-12-10 19:17:44][notice]continue size:62914560 size1:173849826
+[2024-12-10 19:17:48][notice]start upload.
+[2024-12-10 19:17:48][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:60 MB
+[2024-12-10 19:17:48][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:65011712
+[2024-12-10 19:17:48][notice]continue size:65011712 size1:173849826
+[2024-12-10 19:17:53][notice]start upload.
+[2024-12-10 19:17:53][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:62 MB
+[2024-12-10 19:17:53][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:67108864
+[2024-12-10 19:17:53][notice]continue size:67108864 size1:173849826
+[2024-12-10 19:17:57][notice]start upload.
+[2024-12-10 19:17:57][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:64 MB
+[2024-12-10 19:17:57][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:69206016
+[2024-12-10 19:17:57][notice]continue size:69206016 size1:173849826
+[2024-12-10 19:18:02][notice]start upload.
+[2024-12-10 19:18:02][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:66 MB
+[2024-12-10 19:18:02][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:71303168
+[2024-12-10 19:18:02][notice]continue size:71303168 size1:173849826
+[2024-12-10 19:18:06][notice]start upload.
+[2024-12-10 19:18:06][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:68 MB
+[2024-12-10 19:18:06][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:73400320
+[2024-12-10 19:18:06][notice]continue size:73400320 size1:173849826
+[2024-12-10 19:18:11][notice]start upload.
+[2024-12-10 19:18:11][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:70 MB
+[2024-12-10 19:18:11][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:75497472
+[2024-12-10 19:18:11][notice]continue size:75497472 size1:173849826
+[2024-12-10 19:18:15][notice]start upload.
+[2024-12-10 19:18:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:72 MB
+[2024-12-10 19:18:15][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:77594624
+[2024-12-10 19:18:15][notice]continue size:77594624 size1:173849826
+[2024-12-10 19:18:20][notice]start upload.
+[2024-12-10 19:18:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:74 MB
+[2024-12-10 19:18:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:79691776
+[2024-12-10 19:18:20][notice]continue size:79691776 size1:173849826
+[2024-12-10 19:18:25][notice]start upload.
+[2024-12-10 19:18:25][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:76 MB
+[2024-12-10 19:18:25][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:81788928
+[2024-12-10 19:18:25][notice]continue size:81788928 size1:173849826
+[2024-12-10 19:18:29][notice]start upload.
+[2024-12-10 19:18:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:78 MB
+[2024-12-10 19:18:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:83886080
+[2024-12-10 19:18:29][notice]continue size:83886080 size1:173849826
+[2024-12-10 19:18:34][notice]start upload.
+[2024-12-10 19:18:34][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:80 MB
+[2024-12-10 19:18:34][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:85983232
+[2024-12-10 19:18:34][notice]continue size:85983232 size1:173849826
+[2024-12-10 19:18:38][notice]start upload.
+[2024-12-10 19:18:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:82 MB
+[2024-12-10 19:18:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:88080384
+[2024-12-10 19:18:38][notice]continue size:88080384 size1:173849826
+[2024-12-10 19:18:43][notice]start upload.
+[2024-12-10 19:18:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:84 MB
+[2024-12-10 19:18:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:90177536
+[2024-12-10 19:18:43][notice]continue size:90177536 size1:173849826
+[2024-12-10 19:18:47][notice]start upload.
+[2024-12-10 19:18:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:86 MB
+[2024-12-10 19:18:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:92274688
+[2024-12-10 19:18:47][notice]continue size:92274688 size1:173849826
+[2024-12-10 19:19:03][notice]Connect site success
+[2024-12-10 19:19:09][notice]start upload.
+[2024-12-10 19:19:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:88 MB
+[2024-12-10 19:19:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:94371840
+[2024-12-10 19:19:09][notice]continue size:94371840 size1:173849826
+[2024-12-10 19:19:14][notice]start upload.
+[2024-12-10 19:19:14][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:90 MB
+[2024-12-10 19:19:14][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:96468992
+[2024-12-10 19:19:14][notice]continue size:96468992 size1:173849826
+[2024-12-10 19:19:18][notice]start upload.
+[2024-12-10 19:19:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:92 MB
+[2024-12-10 19:19:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:98566144
+[2024-12-10 19:19:18][notice]continue size:98566144 size1:173849826
+[2024-12-10 19:19:23][notice]start upload.
+[2024-12-10 19:19:23][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:94 MB
+[2024-12-10 19:19:23][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:100663296
+[2024-12-10 19:19:23][notice]continue size:100663296 size1:173849826
+[2024-12-10 19:19:27][notice]start upload.
+[2024-12-10 19:19:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:96 MB
+[2024-12-10 19:19:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:102760448
+[2024-12-10 19:19:27][notice]continue size:102760448 size1:173849826
+[2024-12-10 19:19:32][notice]start upload.
+[2024-12-10 19:19:32][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:98 MB
+[2024-12-10 19:19:32][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:104857600
+[2024-12-10 19:19:32][notice]continue size:104857600 size1:173849826
+[2024-12-10 19:19:37][notice]start upload.
+[2024-12-10 19:19:37][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:100 MB
+[2024-12-10 19:19:37][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:106954752
+[2024-12-10 19:19:37][notice]continue size:106954752 size1:173849826
+[2024-12-10 19:19:41][notice]start upload.
+[2024-12-10 19:19:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:102 MB
+[2024-12-10 19:19:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:109051904
+[2024-12-10 19:19:41][notice]continue size:109051904 size1:173849826
+[2024-12-10 19:19:46][notice]start upload.
+[2024-12-10 19:19:46][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:104 MB
+[2024-12-10 19:19:46][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:111149056
+[2024-12-10 19:19:46][notice]continue size:111149056 size1:173849826
+[2024-12-10 19:19:50][notice]start upload.
+[2024-12-10 19:19:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:106 MB
+[2024-12-10 19:19:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:113246208
+[2024-12-10 19:19:50][notice]continue size:113246208 size1:173849826
+[2024-12-10 19:19:55][notice]start upload.
+[2024-12-10 19:19:55][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:108 MB
+[2024-12-10 19:19:55][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:115343360
+[2024-12-10 19:19:55][notice]continue size:115343360 size1:173849826
+[2024-12-10 19:19:59][notice]start upload.
+[2024-12-10 19:19:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:110 MB
+[2024-12-10 19:19:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:117440512
+[2024-12-10 19:19:59][notice]continue size:117440512 size1:173849826
+[2024-12-10 19:20:04][notice]start upload.
+[2024-12-10 19:20:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:112 MB
+[2024-12-10 19:20:04][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:119537664
+[2024-12-10 19:20:04][notice]continue size:119537664 size1:173849826
+[2024-12-10 19:20:09][notice]start upload.
+[2024-12-10 19:20:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:114 MB
+[2024-12-10 19:20:09][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:121634816
+[2024-12-10 19:20:09][notice]continue size:121634816 size1:173849826
+[2024-12-10 19:20:13][notice]start upload.
+[2024-12-10 19:20:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:116 MB
+[2024-12-10 19:20:13][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:123731968
+[2024-12-10 19:20:13][notice]continue size:123731968 size1:173849826
+[2024-12-10 19:20:18][notice]start upload.
+[2024-12-10 19:20:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:118 MB
+[2024-12-10 19:20:18][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:125829120
+[2024-12-10 19:20:18][notice]continue size:125829120 size1:173849826
+[2024-12-10 19:20:22][notice]start upload.
+[2024-12-10 19:20:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:120 MB
+[2024-12-10 19:20:22][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:127926272
+[2024-12-10 19:20:22][notice]continue size:127926272 size1:173849826
+[2024-12-10 19:20:27][notice]start upload.
+[2024-12-10 19:20:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:122 MB
+[2024-12-10 19:20:27][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:130023424
+[2024-12-10 19:20:27][notice]continue size:130023424 size1:173849826
+[2024-12-10 19:20:31][notice]start upload.
+[2024-12-10 19:20:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:124 MB
+[2024-12-10 19:20:31][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:132120576
+[2024-12-10 19:20:31][notice]continue size:132120576 size1:173849826
+[2024-12-10 19:20:36][notice]start upload.
+[2024-12-10 19:20:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:126 MB
+[2024-12-10 19:20:36][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:134217728
+[2024-12-10 19:20:36][notice]continue size:134217728 size1:173849826
+[2024-12-10 19:20:41][notice]start upload.
+[2024-12-10 19:20:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:128 MB
+[2024-12-10 19:20:41][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:136314880
+[2024-12-10 19:20:41][notice]continue size:136314880 size1:173849826
+[2024-12-10 19:20:45][notice]start upload.
+[2024-12-10 19:20:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:130 MB
+[2024-12-10 19:20:45][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:138412032
+[2024-12-10 19:20:45][notice]continue size:138412032 size1:173849826
+[2024-12-10 19:20:50][notice]start upload.
+[2024-12-10 19:20:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:132 MB
+[2024-12-10 19:20:50][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:140509184
+[2024-12-10 19:20:50][notice]continue size:140509184 size1:173849826
+[2024-12-10 19:20:54][notice]start upload.
+[2024-12-10 19:20:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:134 MB
+[2024-12-10 19:20:54][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:142606336
+[2024-12-10 19:20:54][notice]continue size:142606336 size1:173849826
+[2024-12-10 19:20:58][notice]start upload.
+[2024-12-10 19:20:58][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:136 MB
+[2024-12-10 19:20:59][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:144703488
+[2024-12-10 19:20:59][notice]continue size:144703488 size1:173849826
+[2024-12-10 19:21:03][notice]start upload.
+[2024-12-10 19:21:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:138 MB
+[2024-12-10 19:21:03][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:146800640
+[2024-12-10 19:21:03][notice]continue size:146800640 size1:173849826
+[2024-12-10 19:21:14][notice]Connect site success
+[2024-12-10 19:21:20][notice]start upload.
+[2024-12-10 19:21:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:140 MB
+[2024-12-10 19:21:20][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:148897792
+[2024-12-10 19:21:20][notice]continue size:148897792 size1:173849826
+[2024-12-10 19:21:24][notice]start upload.
+[2024-12-10 19:21:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:142 MB
+[2024-12-10 19:21:24][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:150994944
+[2024-12-10 19:21:24][notice]continue size:150994944 size1:173849826
+[2024-12-10 19:21:29][notice]start upload.
+[2024-12-10 19:21:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:144 MB
+[2024-12-10 19:21:29][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:153092096
+[2024-12-10 19:21:29][notice]continue size:153092096 size1:173849826
+[2024-12-10 19:21:33][notice]start upload.
+[2024-12-10 19:21:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:146 MB
+[2024-12-10 19:21:33][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:155189248
+[2024-12-10 19:21:33][notice]continue size:155189248 size1:173849826
+[2024-12-10 19:21:38][notice]start upload.
+[2024-12-10 19:21:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:148 MB
+[2024-12-10 19:21:38][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:157286400
+[2024-12-10 19:21:38][notice]continue size:157286400 size1:173849826
+[2024-12-10 19:21:43][notice]start upload.
+[2024-12-10 19:21:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:150 MB
+[2024-12-10 19:21:43][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:159383552
+[2024-12-10 19:21:43][notice]continue size:159383552 size1:173849826
+[2024-12-10 19:21:47][notice]start upload.
+[2024-12-10 19:21:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:152 MB
+[2024-12-10 19:21:47][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:161480704
+[2024-12-10 19:21:47][notice]continue size:161480704 size1:173849826
+[2024-12-10 19:21:52][notice]start upload.
+[2024-12-10 19:21:52][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:154 MB
+[2024-12-10 19:21:52][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:163577856
+[2024-12-10 19:21:52][notice]continue size:163577856 size1:173849826
+[2024-12-10 19:21:56][notice]start upload.
+[2024-12-10 19:21:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:156 MB
+[2024-12-10 19:21:56][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:165675008
+[2024-12-10 19:21:56][notice]continue size:165675008 size1:173849826
+[2024-12-10 19:22:01][notice]start upload.
+[2024-12-10 19:22:01][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:158 MB
+[2024-12-10 19:22:01][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:167772160
+[2024-12-10 19:22:01][notice]continue size:167772160 size1:173849826
+[2024-12-10 19:22:07][notice]start upload.
+[2024-12-10 19:22:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:160 MB
+[2024-12-10 19:22:07][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:169869312
+[2024-12-10 19:22:07][notice]continue size:169869312 size1:173849826
+[2024-12-10 19:22:12][notice]start upload.
+[2024-12-10 19:22:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:162 MB
+[2024-12-10 19:22:12][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:171966464
+[2024-12-10 19:22:12][notice]continue size:171966464 size1:173849826
+[2024-12-10 19:22:16][notice]start upload.
+[2024-12-10 19:22:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip offset:164 MB
+[2024-12-10 19:22:16][notice]Write file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip success size:173849826
+[2024-12-10 19:22:16][notice]rename temp file:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid_temp-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip to new name:/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/subdomain.redrocklimousine.com_wpvivid-8609a3071642b_2024-12-10-19-08_backup_all.part002.zip
+[2024-12-10 19:22:18][notice]upload finished

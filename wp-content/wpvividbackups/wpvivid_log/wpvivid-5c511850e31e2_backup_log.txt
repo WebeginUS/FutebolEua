@@ -1,0 +1,165 @@
+Log created: 2024-12-03 18:24:40
+Type: backup
+[2024-12-03 18:24:47][notice]Start backing up.
+[2024-12-03 18:24:47][notice]server info fcgi:Off max execution time: 300 wp version:6.6.2 php version:8.1.29 db version:10.11.9 php ini:safe_mode: memory_limit:256M memory_get_usage:18.65 MB memory_get_peak_usage:23.50 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2024-12-03 18:24:47][notice]LiteSpeed Server.
+[2024-12-03 18:24:47][notice]Add LiteSpeed Rule
+[2024-12-03 18:24:47][notice]Prepare to backup backup_db files.
+[2024-12-03 18:24:47][notice]Start exporting database.
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_automatic_cached
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_automatic_camps
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_automatic_categories
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_automatic_links
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_frmt_form_reports
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_access_tokens
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_groups
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_groups_data
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_node_status
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_nodes
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_sessions
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_account_status
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_accounts
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_apps
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_feeds
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_grouped_accounts
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_post_comments
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_fs_schedules
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_gla_attribute_mapping_rules
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_gla_merchant_issues
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_joomsport_box_fields
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_joomsport_box_match
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_joomsport_config
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_joomsport_events_depending
+[2024-12-03 18:24:47][notice]Preparing to dump table wp_joomsport_extra_fields
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_maps
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_match_statuses
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_sports
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_sports_template
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_mailchimp_carts
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_mailchimp_jobs
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_nextend2_smartslider3_generators
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_sl_user_roles
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wc_category_lookup
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wc_reserved_stock
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_woocommerce_shipping_zone_methods
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_woocommerce_shipping_zones
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wpforms_logs
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wpforms_tasks_meta
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_actionscheduler_claims
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_actionscheduler_groups
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_aioseo_crawl_cleanup_logs
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_amazon_links
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_articles_keys
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_articles_links
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_clickbank_links
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_general
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_keywords
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_automatic_youtube_links
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_e_events
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_gla_shipping_times
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_events
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_extra_select
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_groups
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_match_events
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_playerlist
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_season_table
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_seasons
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_teamplayers
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_joomsport_teamstats
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_links
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_nextend2_image_storage
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_nextend2_smartslider3_sliders_xref
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_sl_events
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wc_product_attributes_lookup
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wc_product_download_directories
+[2024-12-03 18:24:48][notice]Preparing to dump table wp_wc_rate_limits
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_tax_rate_classes
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_webhooks
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_attribute_taxonomies
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_log
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_order_items
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_payment_tokens
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_sessions
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_aioseo_crawl_cleanup_blocked_args
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_aioseo_writing_assistant_keywords
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_aioseo_writing_assistant_posts
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_anwpfl_players_manual_stats
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_commentmeta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_e_submissions_values
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_gla_shipping_rates
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_joomsport_match_events_addit
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_litespeed_url
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_nextend2_smartslider3_sliders
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_term_taxonomy
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_termmeta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_terms
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_customer_lookup
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_download_log
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_order_coupon_lookup
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_order_operational_data
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_order_tax_lookup
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_orders_meta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_api_keys
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_order_itemmeta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_payment_tokenmeta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_shipping_zone_locations
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_woocommerce_tax_rate_locations
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_anwpfl_missing_players
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_frmt_form_entry
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_frmt_form_entry_meta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_joomsport_matches
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_joomsport_squad
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_sl_missing_players
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_users
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_admin_notes
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wc_order_stats
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_wpforms_payment_meta
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_aioseo_notifications
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_frmt_form_views
+[2024-12-03 18:24:49][notice]Preparing to dump table wp_sl_player_statistics
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_term_relationships
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wc_admin_note_actions
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wc_order_addresses
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wc_order_product_lookup
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_woocommerce_downloadable_product_permissions
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_woocommerce_tax_rates
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_litespeed_url_file
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_actionscheduler_logs
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_comments
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_qss
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_anwpfl_predictions
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_e_submissions_actions_log
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wc_orders
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wc_product_meta_lookup
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_aioseo_cache
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_nextend2_section_storage
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_sl_games
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_usermeta
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wpforms_payments
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_wprss_logs
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_actionscheduler_actions
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_nextend2_smartslider3_slides
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_e_submissions
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_jetpack_sync_queue
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_gla_budget_recommendations
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_sl_import_mapping
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_automatic_log
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_anwpfl_transfers
+[2024-12-03 18:24:50][notice]Preparing to dump table wp_anwpfl_formations
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_aioseo_posts
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_anwpfl_player_data
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_anwpfl_import_mapping
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_anwpfl_lineups
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_anwpfl_matches
+[2024-12-03 18:24:51][notice]Preparing to dump table wp_anwpfl_players
+[2024-12-03 18:24:56][notice]Preparing to dump table wp_posts
+[2024-12-03 18:24:58][notice]Preparing to dump table wp_postmeta
+[2024-12-03 18:25:01][notice]Preparing to dump table wp_options
+[2024-12-03 18:25:04][error]Task timed out.
+[2024-12-23 21:15:50][notice]Start backing up.
+[2024-12-23 21:15:50][notice]server info fcgi:Off max execution time: 300 wp version:6.7.1 php version:8.1.29 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:15.97 MB memory_get_peak_usage:20.81 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2024-12-23 21:15:50][notice]LiteSpeed Server.
+[2024-12-23 21:15:50][notice]Add LiteSpeed Rule
+[2024-12-23 21:15:50][notice]Backup cancelled.
+[2024-12-23 21:15:50][notice]LiteSpeed Server.
+[2024-12-23 21:15:50][notice]Clear LiteSpeed Rule

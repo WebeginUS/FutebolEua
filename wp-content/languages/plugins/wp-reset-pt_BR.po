@@ -1,0 +1,506 @@
+# Translation of Plugins - WP Reset &#8211; Most Advanced WordPress Reset Tool - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - WP Reset &#8211; Most Advanced WordPress Reset Tool - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-11-13 07:58:35+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - WP Reset &#8211; Most Advanced WordPress Reset Tool - Stable (latest release)\n"
+
+#. translators: %s is replaced with the link to the documentation page
+#: wp-reset.php:2105
+msgid "All tools and features are explained in detail in <a href=\"%s\" target=\"_blank\">the documentation</a>. We did our best to describe how things work on both the code level and an \"average user\" level."
+msgstr "Todas as ferramentas e recursos são explicados em detalhes na <a href=\"%s\" target=\"_blank\">documentação</a>. Fizemos o possível para descrever como as coisas funcionam, tanto no nível do código, quanto no nível do \"usuário comum\"."
+
+#. translators: %s is replaced with the .htaccess file path
+#: wp-reset.php:2027
+msgid "This action deletes the .htaccess file located in <code>%s</code><br><b>There is NO UNDO. WP Reset does not make any file backups.</b></p>"
+msgstr "Esta ação exclui o arquivo \".htaccess\" localizado em <code>%s</code><br><b>NÃO HÁ COMO DESFAZER. O WP Reset não faz nenhum backup de arquivos.</b></p>"
+
+#. translators: %d is replaced with the number of custom tables
+#: wp-reset.php:1971
+msgid "The following %d custom tables are affected by this tool: "
+msgstr "As seguintes tabelas personalizadas %d são afetadas por esta ferramenta: "
+
+#. translators: %s is replaced with the table prefix
+#: wp-reset.php:1968
+msgid "This action affects only custom tables with <code>%s</code> prefix. Core WP tables and other tables in the database that do not have that prefix will not be deleted/emptied. Deleting (dropping) tables completely removes them from the database. Emptying (truncating) removes all content from them, but keeps the structure intact.<br>Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before deleting custom tables\">create a snapshot</a> before using this tool if you want to be able to undo its actions.</p>"
+msgstr "Esta ação afeta apenas as tabelas personalizadas com o prefixo <code>%s</code>. As tabelas dos arquivos básicos do WP e outras tabelas no banco de dados que não tenham esse prefixo, não serão excluídas/esvaziadas. A exclusão (dropagem) de tabelas as remove completamente do banco de dados. O esvaziamento (truncamento) remove todo o conteúdo delas, mas mantém a estrutura intacta.<br>Sempre <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Antes da exclusão das tabelas personalizadas\">crie um instantâneo</a> antes de usar esta ferramenta, se quiser desfazer suas ações.</p>"
+
+#. translators: %1$s is replaced with the uploads folder path, %2$s is replaced
+#. with the URL to WordPress Media upload page
+#: wp-reset.php:1939
+msgid "All files in <code>%1$s</code> folder will be deleted. Including folders and subfolders, and files in subfolders. Files associated with <a href=\"%2$s\">media</a> entries will be deleted too.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "Todos os arquivos da pasta <code>%1$s</code> serão excluídos. Incluindo pastas e subpastas, e arquivos em subpastas. Os arquivos associados às entradas <a href=\"%2$s\">media</a> também serão excluídos.<br><b>NÃO HÁ COMO DESFAZER. O WP Reset não faz nenhum backup de arquivos.</b>"
+
+#. translators: %s is replaced with the currently active theme name
+#: wp-reset.php:1902
+msgid "All themes will be deleted. Including the currently active theme - %s.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "Todos os temas serão excluídos. Incluindo o tema ativo no momento - %s.<br><b>NÃO HÁ COMO DESFAZER. O WP Reset não faz nenhum backup de arquivos.</b>"
+
+#: wp-reset.php:266
+msgid "Unknown Notice."
+msgstr "Notificação desconhecida."
+
+#. translators: %s is replaced with "reset"
+#: wp-reset.php:1713
+msgid "Type in: %s"
+msgstr "Digite: %s"
+
+#: wp-reset.php:1544
+msgid "Thank you for purchasing WP Reset PRO!"
+msgstr "Obrigado por adquirir o WP Reset PRO!"
+
+#: wp-reset.php:2172
+msgid "Activate PRO License"
+msgstr "Ativar a licença PRO"
+
+#: wp-reset.php:2161
+msgid "WP Reset PRO"
+msgstr "WP Reset PRO"
+
+#: wp-reset.php:2134
+msgid "Premium Email Support"
+msgstr "Suporte premium por e-mail"
+
+#: wp-reset.php:1993
+msgid "Switch WP Version"
+msgstr "Alterar a versão do WP"
+
+#: wp-reset.php:1950
+msgid "Clean wp-content Folder"
+msgstr "Limpar a pasta \"wp-content\""
+
+#: wp-reset.php:1918
+msgid "Delete MU Plugins & Drop-ins"
+msgstr "Excluir plugins e extensões de MU (de uso obrigatório)"
+
+#: wp-reset.php:1886
+msgid "Delete Widgets"
+msgstr "Excluir widgets"
+
+#: wp-reset.php:1853
+msgid "Delete Content"
+msgstr "Excluir conteúdo"
+
+#: wp-reset.php:1843
+msgid "Delete Local Data"
+msgstr "Excluir dados locais"
+
+#: wp-reset.php:1834
+msgid "Purge Cache"
+msgstr "Limpar o cache"
+
+#: wp-reset.php:1814
+msgid "Reset User Roles"
+msgstr "Redefinir funções de usuário"
+
+#: wp-reset.php:1736
+msgid "Reset WordPress &amp; Delete All Custom Files &amp; Data"
+msgstr "Redefinir o WordPress e excluir todos os arquivos e dados personalizados"
+
+#: wp-reset.php:1733
+msgid "Type <b>reset</b> in the confirmation field to confirm the reset and then click the \"Reset WordPress &amp; Delete All Custom Files &amp; Data\" button. <b>There is NO UNDO."
+msgstr "Digite <b>reset</b> no campo de confirmação para confirmar a redefinição e, depois clique no botão \"Redefinir o WordPress e excluir todos os arquivos e dados personalizados\". <b>NÃO É POSSÍVEL DESFAZER."
+
+#: wp-reset.php:1722
+msgid "Nuclear Site Reset"
+msgstr "Reinicialização da instalação do núcleo"
+
+#: wp-reset.php:1689
+msgid "Options Reset"
+msgstr "Redefinição de opções"
+
+#: wp-reset.php:1669
+msgid "WP Reset plugin will be reactivated if that option is chosen"
+msgstr "O plugin \"WP Reset\" será reativado se esta opção for escolhida"
+
+#: wp-reset.php:1666
+msgid "see the table above to find out what exactly will be reset or deleted"
+msgstr "consulte a tabela acima para saber o que exatamente será redefinido ou excluído"
+
+#: wp-reset.php:1664
+msgid "remember, always <b>make a backup first</b> or use <a href=\"#\" class=\"change-tab\" data-tab=\"2\">snapshots</a>"
+msgstr "lembre-se, sempre <b>faça um backup primeiro</b> ou use <a href=\"#\" class=\"change-tab\" data-tab=\"2\">instantâneos</a>"
+
+#: wp-reset.php:1662
+msgid "What happens when I run any Reset tool?"
+msgstr "O que acontece quando eu executo qualquer ferramenta de redefinição?"
+
+#: wp-reset.php:1455
+msgid "PRO"
+msgstr "PRO"
+
+#: wp-reset.php:1360
+msgid "Open documentation for this tool"
+msgstr "Abra a documentação desta ferramenta"
+
+#: wp-reset.php:406
+msgid "is already installed"
+msgstr "já está instalado"
+
+#: wp-reset.php:405
+msgid "Could not install"
+msgstr "Não foi possível instalar"
+
+#: wp-reset.php:404
+msgid "Could not delete"
+msgstr "Não foi possível excluir"
+
+#: wp-reset.php:403
+msgid "Could not deactivate"
+msgstr "Não foi possível desativar"
+
+#: wp-reset.php:402
+msgid "Could not activate"
+msgstr "Não foi possível ativar"
+
+#: wp-reset.php:401
+msgid "Installing"
+msgstr "Instalando"
+
+#: wp-reset.php:400
+msgid "Deleting"
+msgstr "Excluindo"
+
+#: wp-reset.php:399
+msgid "Deactivating"
+msgstr "Desativando"
+
+#: wp-reset.php:398
+msgid "Activating"
+msgstr "Ativando"
+
+#: wp-reset.php:395
+msgid "Enter snapshot name or brief description"
+msgstr "Digite o nome do instantâneo ou uma breve descrição"
+
+#: wp-reset.php:394
+msgid "Snapshot name or brief description, ie: before plugin install"
+msgstr "Nome ou breve descrição do instantâneo, ou seja, antes da instalação do plugin"
+
+#: wp-reset.php:393
+msgid "Create snapshot"
+msgstr "Criar instantâneo"
+
+#: wp-reset.php:392
+msgid "Creating snapshot. Please wait."
+msgstr "Criando instantâneo. Aguarde."
+
+#: wp-reset.php:391
+msgid "Snapshot created"
+msgstr "Instantâneo criado"
+
+#: wp-reset.php:1366
+msgid "Create Snapshot"
+msgstr "Criar instantâneo"
+
+#: wp-reset.php:1806
+msgid "All options (mods) for all themes will be reset; not just for the active theme. The tool works only for themes that use the <a href=\"https://codex.wordpress.org/Theme_Modification_API\" target=\"_blank\">WordPress theme modification API</a>. If options are saved in some other, custom way they won't be reset.<br> Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting theme options\">create a snapshot</a> before using this tool if you want to be able to undo its actions."
+msgstr "Todas as opções (modificações) de todos os temas serão redefinidas; não apenas do tema ativo. A ferramenta funciona apenas para temas que usam a <a href=\"https://codex.wordpress.org/Theme_Modification_API\" target=\"_blank\">API de modificação de temas do WordPress</a>. Se as opções foram salvas de alguma outra forma personalizada, elas não serão redefinidas.<br> Sempre <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Antes de redefinir as opções do tema\">crie um instantâneo</a> antes de usar esta ferramenta se você quiser desfazer suas ações."
+
+#: wp-reset.php:1772
+msgid "Index of Tools"
+msgstr "Índice de ferramentas"
+
+#: wp-reset.php:1714
+msgid "Reset Site"
+msgstr "Redefinir site"
+
+#: wp-reset.php:1709
+msgid "Type <b>reset</b> in the confirmation field to confirm the reset and then click the \"Reset WordPress\" button.<br>Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">create a snapshot</a> before resetting if you want to be able to undo."
+msgstr "Digite <b>reset</b> no campo de confirmação para confirmar a redefinição e, depois clique no botão \"Redefinir o WordPress\".<br>Sempre <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Antes de redefinir o site\">crie um instantâneo</a> antes de redefinir se você quiser desfazer."
+
+#: wp-reset.php:1703
+msgid "Site Reset"
+msgstr "Redefinição do site"
+
+#: wp-reset.php:1665
+msgid "you will have to confirm the action one more time"
+msgstr "você terá que confirmar a ação mais uma vez"
+
+#: wp-reset.php:1591
+msgid "Please read carefully before proceeding"
+msgstr "Leia com atenção antes de continuar"
+
+#: wp-reset.php:1452 wp-reset.php:2341
+msgid "Snapshots"
+msgstr "Instantâneos"
+
+#: wp-reset.php:388
+msgid "Clicking \"Reset WordPress\" will reset your site to default values. All content will be lost. Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">create a snapshot</a> if you want to be able to undo.</b>"
+msgstr "Clicar em \"Redefinir o WordPress\" irá redefinir seu site para os valores padrão. Todo o conteúdo será perdido. Sempre <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Antes de redefinir o site\">crie um instantâneo</a> se você quiser desfazer.</b>"
+
+#. Description of the plugin
+#: wp-reset.php
+msgid "Reset the entire site or just selected parts while reserving the option to undo by using snapshots."
+msgstr "Redefina o site inteiro ou apenas partes selecionadas, mantendo a opção de desfazer usando instantâneos."
+
+#: wp-reset.php:396
+msgid "Create a new snapshot"
+msgstr "Crie um novo instantâneo"
+
+#: wp-reset.php:2048
+msgid "Have a set of plugins (and themes) that you install and activate after every reset? Or on every fresh WordPress installation? Well, no more clicking install &amp; active for ten minutes! Build the collection once and install it with one click as many times as needed.</p><p>WP Reset stores collections in the cloud so they're accessible on every site you build. You can use free plugins and themes from the official repo, and PRO ones by uploading a ZIP file. We'll safely store your license keys too, so you have everything in one place."
+msgstr "Você costuma instalar e ativar um conjunto de plugins (e temas) após cada reinicialização? Ou em cada nova instalação do WordPress? Bem, não precisa mais clicar em instalar e ativar por dez minutos! Crie a coleção apenas uma vez e a instale com um único clique quantas vezes forem necessárias.</p><p>O WP Reset armazena coleções na nuvem para que elas possam ser acessadas em todos os sites que você criar. Você pode usar plugins e temas gratuitos do repositório oficial e plugins PRO enviando um arquivo ZIP. Também iremos armazenar com segurança suas chaves de licença, para que você tenha tudo em um só lugar."
+
+#: wp-reset.php:1572
+msgid "Please help us spread the word &amp; keep the plugin up-to-date"
+msgstr "Nos ajude a divulgar e a manter o plugin atualizado"
+
+#: wp-reset.php:387
+msgid "Are you sure you want to reset the site?"
+msgstr "Tem certeza de que quer redefinir o site?"
+
+#: wp-reset.php:2143
+msgid "No need for donations :) If you can give us a <a href=\"https://wordpress.org/support/plugin/wp-reset/reviews/#new-post\" target=\"_blank\">five star rating</a> you'll help out more than you can imagine. A public mention <a href=\"https://twitter.com/webfactoryltd\" target=\"_blank\">@webfactoryltd</a> also does wonders. Thank you!"
+msgstr "Não é necessário fazer doações :) Se você puder nos dar uma <a href=\"https://wordpress.org/support/plugin/wp-reset/reviews/#new-post\" target=\"_blank\">classificação de cinco estrelas</a> você estará ajudando mais do que pode imaginar. Uma menção pública <a href=\"https://twitter.com/webfactoryltd\" target=\"_blank\">@webfactoryltd</a> também faz maravilhas. Obrigado!"
+
+#: wp-reset.php:2102
+msgid "Documentation"
+msgstr "Documentação"
+
+#: wp-reset.php:1804
+msgid "Reset Theme Options"
+msgstr "Redefinir opções do tema"
+
+#: wp-reset.php:1453
+msgid "Collections"
+msgstr "Coleções"
+
+#: wp-reset.php:2024
+msgid "Delete .htaccess File"
+msgstr "Excluir o arquivo \".htaccess\""
+
+#: wp-reset.php:271
+msgid "Notice is already dismissed."
+msgstr "A notificação já foi dispensada."
+
+#: wp-reset.php:262 wp-reset.php:848
+msgid "You are not allowed to run this action."
+msgstr "Você não tem permissão para executar esta ação."
+
+#: wp-reset.php:1981
+msgid "There are no custom tables. There's nothing for this tool to empty or delete."
+msgstr "Não há tabelas personalizadas. Não há nada para esta ferramenta esvaziar ou excluir."
+
+#: wp-reset.php:1965
+msgid "Empty or Delete Custom Tables"
+msgstr "Esvaziar ou excluir tabelas personalizadas"
+
+#: wp-reset.php:1911
+msgid "All plugins will be deleted except for WP Reset which will remain active.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "Todos os plugins serão excluídos, exceto o WP Reset, que permanecerá ativo. <br><b>NÃO É POSSÍVEL DESFAZER. O WP Reset não faz nenhum backup de arquivos.</b>"
+
+#: wp-reset.php:1909
+msgid "Delete Plugins"
+msgstr "Excluir plugins"
+
+#: wp-reset.php:1899
+msgid "Delete Themes"
+msgstr "Excluir temas"
+
+#: wp-reset.php:1936
+msgid "Clean uploads Folder"
+msgstr "Limpar pasta de envios"
+
+#: wp-reset.php:1824
+msgid "Delete Transients"
+msgstr "Excluir transientes"
+
+#: wp-reset.php:1204
+msgid "Open WP Reset Tools"
+msgstr "Abrir ferramentas de redefinição do WP"
+
+#: wp-reset.php:2141
+msgid "Care to Help Out?"
+msgstr "Quer nos dar uma ajudinha?"
+
+#: wp-reset.php:1560
+msgid "WP Reset is not compatible with multisite!"
+msgstr "O WP Reset não é compatível com multisite!"
+
+#: wp-reset.php:1228 wp-reset.php:1574
+msgid "Rate the plugin ★★★★★"
+msgstr "Classifique o plugin ★★★★★"
+
+#: wp-reset.php:1228
+msgid "Rate the plugin"
+msgstr "Classifique o plugin"
+
+#: wp-reset.php:376
+msgid "An error has occurred."
+msgstr "Ocorreu um erro."
+
+#: wp-reset.php:2129
+msgid "We are very active on the <a href=\"https://wordpress.org/support/plugin/wp-reset\" target=\"_blank\">official WP Reset support forum</a>. If you found a bug, have a feature idea or just want to say hi - please drop by. We love to hear back from our users."
+msgstr "Somos muito ativos no <a href=\"https://wordpress.org/support/plugin/wp-reset\" target=\"_blank\">fórum de suporte oficial do WP Reset</a>. Se você encontrou um erro, tem uma ideia de recurso ou apenas quer dizer oi, dê uma passada por lá. Adoramos receber comentários dos nossos usuários."
+
+#: wp-reset.php:2127
+msgid "Public Support Forum"
+msgstr "Fórum de suporte público"
+
+#: wp-reset.php:1451
+msgid "Tools"
+msgstr "Ferramentas"
+
+#: wp-reset.php:852 wp-reset.php:1011
+msgid "Unknown tool."
+msgstr "Ferramenta desconhecida."
+
+#: wp-reset.php:1708
+msgid "Reactivate all currently active plugins"
+msgstr "Reativar todos os plugins ativos no momento"
+
+#: wp-reset.php:1706 wp-reset.php:1731
+msgid "Reactivate WP Reset plugin"
+msgstr "Reativar o plugin WP Reset"
+
+#: wp-reset.php:1695 wp-reset.php:1705
+msgid "Reactivate current theme"
+msgstr "Reativar o tema atual"
+
+#: wp-reset.php:1369 wp-reset.php:2342
+msgid "Collapse / expand box"
+msgstr "Recolher/expandir caixa"
+
+#: wp-reset.php:1561
+msgid "Please be careful when using WP Reset with multisite enabled. It's not recommended to reset the main site. Sub-sites should be OK. We're working on making it fully compatible with WP-MU. <b>Till then please be careful.</b> Thank you for understanding."
+msgstr "Tenha cuidado ao usar o WP Reset com o multisite ativado. Não é recomendável redefinir o site principal. Os subsites devem funcionar bem. Estamos trabalhando para torná-lo totalmente compatível com o WP-MU (WordPress multi-usuário). <b>Até lá, tenha cuidado.</b> Agradecemos sua compreensão."
+
+#. Plugin URI of the plugin
+#: wp-reset.php
+msgid "https://wpreset.com/"
+msgstr "https://wpreset.com/"
+
+#. translators: %s is replaced with the literal html "<code>--yes</code>"
+#: wp-reset.php:1676
+msgid "All actions have to be confirmed. If you want to skip confirmation use the standard %s option. Please be careful and backup first."
+msgstr "Todas as ações precisam ser confirmadas. Se você quiser pular a confirmação, use a opção padrão %s. Tenha cuidado e faça um backup primeiro."
+
+#. translators: %s is replaced with the literal html "<code>wp help
+#. reset</code>"
+#: wp-reset.php:1674
+msgid "All tools available via GUI are available in WP-CLI as well. To get the list of commands run %s. Instead of the active user, the first user with admin privileges found in the database will be restored. "
+msgstr "Todas as ferramentas disponíveis na GUI (interface gráfica do usuário) também estão disponíveis na WP-CLI (interface de linha de comando do WordPress). Para acessar a lista de comandos, execute %s. Em vez do usuário ativo, será restaurado o primeiro usuário com privilégios de administrador encontrado no banco de dados. "
+
+#: wp-reset.php:1672
+msgid "WP-CLI Support"
+msgstr "Suporte a WP-CLI"
+
+#: wp-reset.php:1574
+msgid "I've already rated it"
+msgstr "Eu já classifiquei"
+
+#: wp-reset.php:1574
+msgid "Rate WP Reset"
+msgstr "Classifique o WP Reset"
+
+#: wp-reset.php:1573
+msgid "If you use &amp; enjoy WP Reset, <b>please rate it on WordPress.org</b>. It only takes a second and helps us keep the plugin maintained. Thank you!"
+msgstr "Se você usa e está satisfeito com o WP Reset, <b>classifique-o no WordPress.org</b>. Isso leva apenas um segundo e nos ajudará a manter o plugin atualizado. Obrigado!"
+
+#: wp-reset.php:1431
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Você não tem permissão para acessar esta página."
+
+#. translators: %1$s is replaced with the current user's username, %2$s is
+#. replaced with the URL to WP Reset settings page
+#: wp-reset.php:1294
+msgid "<b>Site has been successfully reset to default settings.</b><br>User \"%1$s\" was restored with the password unchanged. Open <a href=\"%2$s\">WP Reset</a> to do another reset."
+msgstr "<b>O site foi redefinido para as configurações padrão.</b><br>O usuário \"%1$s\" foi restaurado com a senha inalterada. Abra o <a href=\"%2$s\">WP Reset</a> para fazer outra redefinição."
+
+#: wp-reset.php:1227
+msgid "Plugin Homepage"
+msgstr "Página inicial do plugin"
+
+#: wp-reset.php:1226 wp-reset.php:1454
+msgid "Support"
+msgstr "Suporte"
+
+#: wp-reset.php:1226
+msgid "Get help"
+msgstr "Obtenha ajuda"
+
+#: wp-reset.php:390
+msgid "Resetting in progress. Please wait."
+msgstr "Redefinição em andamento. Aguarde."
+
+#: wp-reset.php:386
+msgid "Are you sure you want to proceed?"
+msgstr "Tem certeza de que deseja continuar?"
+
+#: wp-reset.php:384
+msgid "OK"
+msgstr "OK"
+
+#: wp-reset.php:383
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: wp-reset.php:382
+msgid "Invalid confirmation"
+msgstr "Confirmação inválida"
+
+#: wp-reset.php:381
+msgid "Please type \"reset\" in the confirmation field."
+msgstr "Digite \"reset\" no campo de confirmação."
+
+#: wp-reset.php:375
+msgid "An undocumented error has occurred. Please refresh the page and try again."
+msgstr "Ocorreu um erro sem documentação. Atualize a página e tente novamente."
+
+#. Author URI of the plugin
+#: wp-reset.php
+msgid "https://www.webfactoryltd.com/"
+msgstr "https://www.webfactoryltd.com/"
+
+#. Author of the plugin
+#: wp-reset.php
+msgid "WebFactory Ltd"
+msgstr "WebFactory Ltd"
+
+#. Plugin Name of the plugin
+#: wp-reset.php wp-reset.php:248 wp-reset.php:377 wp-reset.php:1439
+msgid "WP Reset"
+msgstr "WP Reset"
+
+#: wp-reset.php:1735
+msgid "Type in \"reset\""
+msgstr "Digite \"reset\""
+
+#: wp-reset.php:1450
+msgid "Reset"
+msgstr "Redefinir"
+
+#: wp-reset.php:1668
+msgid "you will be logged out, automatically logged back in and taken to the admin dashboard"
+msgstr "você será desconectado, conectado novamente de forma automática e levado ao painel de administração"
+
+#: wp-reset.php:1667
+msgid "site title, WordPress URL, site URL, site language, search engine visibility and current user will always be restored"
+msgstr "o título do site, o URL do WordPress, o URL do site, o idioma do site, a visibilidade do mecanismo de pesquisa e o usuário atual sempre serão restaurados"
+
+#: wp-reset.php:1163
+msgid "Something went wrong. Please refresh the page and try again."
+msgstr "Algo deu errado. Atualize a página e tente novamente."
+
+#: wp-reset.php:1169
+msgid "<b>Invalid confirmation code.</b> Please type \"reset\" in the confirmation field."
+msgstr "<b>Código de confirmação inválido.</b> Digite \"reset\" no campo de confirmação."
+
+#: wp-reset.php:389
+msgid "Click \"Cancel\" to abort."
+msgstr "Clique em \"Cancelar\" para cancelar."
+
+#: wp-reset.php:1268
+msgid "Visit WP Reset page for more info"
+msgstr "Acesse a página do WP Reset para mais informações"
+
+#: wp-reset.php:385
+msgid "Reset WordPress"
+msgstr "Redefinir o WordPress"

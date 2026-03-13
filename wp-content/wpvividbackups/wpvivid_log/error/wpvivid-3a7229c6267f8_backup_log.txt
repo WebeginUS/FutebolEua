@@ -1,0 +1,436 @@
+Log created: 2025-04-18 07:32:34
+Type: backup
+[2025-04-18 07:32:35][notice]Start backing up.
+[2025-04-18 07:32:35][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:13.65 MB memory_get_peak_usage:13.87 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:32:35][notice]LiteSpeed Server.
+[2025-04-18 07:32:35][notice]Add LiteSpeed Rule
+[2025-04-18 07:32:35][notice]Prepare to backup backup_db files.
+[2025-04-18 07:32:35][notice]Start exporting database.
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_cached
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_camps
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_categories
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_links
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_frmt_form_reports
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_access_tokens
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_groups
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_groups_data
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_node_status
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_nodes
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_sessions
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_account_status
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_accounts
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_apps
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_feeds
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_grouped_accounts
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_post_comments
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_fs_schedules
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_gla_attribute_mapping_rules
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_gla_merchant_issues
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_box_fields
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_box_match
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_config
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_events_depending
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_extra_fields
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_maps
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_match_statuses
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_sports
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_joomsport_sports_template
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_mailchimp_carts
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_mailchimp_jobs
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_nextend2_smartslider3_generators
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_sl_user_roles
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_wc_category_lookup
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_wc_reserved_stock
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_woocommerce_shipping_zone_methods
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_woocommerce_shipping_zones
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_wpforms_logs
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_wpforms_tasks_meta
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_actionscheduler_claims
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_actionscheduler_groups
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_aioseo_crawl_cleanup_logs
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_amazon_links
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_articles_keys
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_articles_links
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_clickbank_links
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_general
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_keywords
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_automatic_youtube_links
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_e_events
+[2025-04-18 07:32:35][notice]Preparing to dump table wp_gla_shipping_times
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_events
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_extra_select
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_groups
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_match_events
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_playerlist
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_season_table
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_seasons
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_teamplayers
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_teamstats
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_links
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_nextend2_image_storage
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_nextend2_smartslider3_sliders_xref
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_sl_events
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_product_attributes_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_product_download_directories
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_rate_limits
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_tax_rate_classes
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_webhooks
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_attribute_taxonomies
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_log
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_order_items
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_payment_tokens
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_sessions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_crawl_cleanup_blocked_args
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_writing_assistant_keywords
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_writing_assistant_posts
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_players_manual_stats
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_commentmeta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_e_submissions_values
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_gla_shipping_rates
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_match_events_addit
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_litespeed_url
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_nextend2_smartslider3_sliders
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_snippets
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_term_taxonomy
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_termmeta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_terms
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_customer_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_download_log
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_coupon_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_operational_data
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_tax_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_orders_meta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_api_keys
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_order_itemmeta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_payment_tokenmeta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_shipping_zone_locations
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_tax_rate_locations
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_missing_players
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_e_notes_users_relations
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_frmt_form_entry
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_frmt_form_entry_meta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_matches
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_joomsport_squad
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_sl_missing_players
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_users
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_admin_note_actions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_admin_notes
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_stats
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wpforms_payment_meta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_notifications
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_frmt_form_views
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_sl_player_statistics
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_addresses
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_order_product_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_downloadable_product_permissions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_woocommerce_tax_rates
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_actionscheduler_logs
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_litespeed_url_file
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_predictions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_comments
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_qss
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_e_submissions_actions_log
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_term_relationships
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_orders
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wc_product_meta_lookup
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_cache
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_sl_games
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wpforms_payments
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_usermeta
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_actionscheduler_actions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_e_notes
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_nextend2_section_storage
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_nextend2_smartslider3_slides
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_wprss_logs
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_e_submissions
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_jetpack_sync_queue
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_gla_budget_recommendations
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_sl_import_mapping
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_transfers
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_formations
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_aioseo_posts
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_player_data
+[2025-04-18 07:32:36][notice]Preparing to dump table wp_anwpfl_import_mapping
+[2025-04-18 07:32:37][notice]Preparing to dump table wp_anwpfl_lineups
+[2025-04-18 07:32:37][notice]Preparing to dump table wp_automatic_log
+[2025-04-18 07:32:37][notice]Preparing to dump table wp_options
+[2025-04-18 07:32:37][notice]Preparing to dump table wp_anwpfl_matches
+[2025-04-18 07:32:37][notice]Preparing to dump table wp_anwpfl_players
+[2025-04-18 07:32:42][notice]Preparing to dump table wp_posts
+[2025-04-18 07:32:43][notice]Preparing to dump table wp_postmeta
+[2025-04-18 07:32:47][notice]Exporting database finished.
+[2025-04-18 07:32:47][notice]Start compressing database
+[2025-04-18 07:32:47][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32.part001.sql
+[2025-04-18 07:32:55][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_db.part001.zip, filesize: 13.91 MB
+[2025-04-18 07:32:55][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32.part002.sql
+[2025-04-18 07:32:55][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_db.part001.zip, filesize: 15.11 MB
+[2025-04-18 07:32:55][notice]Compressing database completed
+[2025-04-18 07:32:55][notice]Backing up backup_db completed.
+[2025-04-18 07:32:55][notice]Prepare to backup backup_themes files.
+[2025-04-18 07:32:55][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_themes.part001.zip index:54
+[2025-04-18 07:32:55][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_themes.part001.zip success. index:54 file size:191.64 KB
+[2025-04-18 07:32:55][notice]Backing up backup_themes completed.
+[2025-04-18 07:32:55][notice]Prepare to backup backup_plugin files.
+[2025-04-18 07:32:57][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_plugin.part001.zip index:9531
+[2025-04-18 07:33:06][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_plugin.part001.zip success. index:9531 file size:45.82 MB
+[2025-04-18 07:33:07][notice]Backing up backup_plugin completed.
+[2025-04-18 07:33:07][notice]Prepare to backup backup_uploads files.
+[2025-04-18 07:33:17][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part001.zip index:29613
+[2025-04-18 07:33:28][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part001.zip success. index:29613 file size:168.97 MB
+[2025-04-18 07:33:29][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part002.zip index:62009
+[2025-04-18 07:33:42][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part002.zip success. index:62009 file size:173.20 MB
+[2025-04-18 07:33:43][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part003.zip index:72255
+[2025-04-18 07:33:50][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part003.zip success. index:72255 file size:165.83 MB
+[2025-04-18 07:33:52][notice]Backing up backup_uploads completed.
+[2025-04-18 07:33:52][notice]Prepare to backup backup_content files.
+[2025-04-18 07:33:52][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_content.part001.zip index:162
+[2025-04-18 07:33:52][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_content.part001.zip success. index:162 file size:1.81 MB
+[2025-04-18 07:33:52][notice]Backing up backup_content completed.
+[2025-04-18 07:33:52][notice]Prepare to backup backup_core files.
+[2025-04-18 07:33:53][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_core.part001.zip index:2799
+[2025-04-18 07:33:57][notice]Compressing zip file:futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_core.part001.zip success. index:2799 file size:14.36 MB
+[2025-04-18 07:33:57][notice]Backing up backup_core completed.
+[2025-04-18 07:33:57][notice]Prepare to backup backup_merge files.
+[2025-04-18 07:33:57][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_db.zip
+[2025-04-18 07:33:57][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip, filesize: 12.60 MB
+[2025-04-18 07:33:57][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_themes.zip
+[2025-04-18 07:33:57][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip, filesize: 12.78 MB
+[2025-04-18 07:33:57][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_plugin.zip
+[2025-04-18 07:33:59][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip, filesize: 56.50 MB
+[2025-04-18 07:33:59][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part001.zip
+[2025-04-18 07:34:04][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip, filesize: 158.98 MB
+[2025-04-18 07:34:06][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part002.zip
+[2025-04-18 07:34:11][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part003.zip, filesize: 162.23 MB
+[2025-04-18 07:34:13][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_uploads.part003.zip
+[2025-04-18 07:34:18][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part004.zip, filesize: 161.88 MB
+[2025-04-18 07:34:18][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_content.zip
+[2025-04-18 07:34:19][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part004.zip, filesize: 163.63 MB
+[2025-04-18 07:34:19][notice]Prepare to zip file. file: futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_core.zip
+[2025-04-18 07:34:21][notice]Adding zip files completed.futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part004.zip, filesize: 177.57 MB
+[2025-04-18 07:34:22][notice]Backing up backup_merge completed.
+[2025-04-18 07:34:24][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip
+[2025-04-18 07:34:24][notice]Check if the server already has the same name file.
+[2025-04-18 07:34:24][notice]Creating upload session.
+[2025-04-18 07:34:25][notice]get upload id success:{"result":"success","upload_id":14274595714}
+[2025-04-18 07:34:25][notice]Ready to start uploading files.
+[2025-04-18 07:34:28][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 0.00 B speed:0kb/s
+[2025-04-18 07:34:33][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 6.00 MB speed:1258.29kb/s
+[2025-04-18 07:34:36][notice]In shutdown function last message type:2 str:unlink(/home/u436439711/domains/futeboleua.com.br/public_html/application/wp-content/wpvividbackups/futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32.part002.sql.zip): No such file or directory
+[2025-04-18 07:34:36][error]Task timed out.
+[2025-04-18 07:34:47][notice]Start backing up.
+[2025-04-18 07:34:47][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.22 MB memory_get_peak_usage:12.91 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:34:48][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip
+[2025-04-18 07:34:48][notice]Check if the server already has the same name file.
+[2025-04-18 07:34:49][notice]Creating upload session.
+[2025-04-18 07:34:49][notice]get upload id success:{"result":"success","upload_id":14274596650}
+[2025-04-18 07:34:49][notice]Ready to start uploading files.
+[2025-04-18 07:34:52][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 0.00 B speed:0kb/s
+[2025-04-18 07:34:57][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 6.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:02][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 12.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:07][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 18.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:12][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 24.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:18][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 30.00 MB speed:1048.58kb/s
+[2025-04-18 07:35:24][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 36.00 MB speed:1048.58kb/s
+[2025-04-18 07:35:30][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 42.00 MB speed:1048.58kb/s
+[2025-04-18 07:35:35][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 48.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:40][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip Total size: 56.50 MB Uploaded: 54.00 MB speed:1258.29kb/s
+[2025-04-18 07:35:45][notice]Finished uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part001.zip
+[2025-04-18 07:35:45][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:35:45][notice]Check if the server already has the same name file.
+[2025-04-18 07:35:45][notice]Creating upload session.
+[2025-04-18 07:35:47][notice]get upload id success:{"result":"success","upload_id":14274598962}
+[2025-04-18 07:35:47][notice]Ready to start uploading files.
+[2025-04-18 07:35:50][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 0.00 B speed:0kb/s
+[2025-04-18 07:35:55][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 6.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:01][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 12.00 MB speed:1048.58kb/s
+[2025-04-18 07:36:06][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 18.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:11][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 24.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:17][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 30.00 MB speed:1048.58kb/s
+[2025-04-18 07:36:22][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 36.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:27][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 42.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:32][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 48.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:37][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 54.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:43][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 60.00 MB speed:1048.58kb/s
+[2025-04-18 07:36:48][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 66.00 MB speed:1258.29kb/s
+[2025-04-18 07:36:48][error]Task timed out.
+[2025-04-18 07:36:58][notice]Start backing up.
+[2025-04-18 07:36:58][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.34 MB memory_get_peak_usage:13.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:36:59][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:36:59][notice]Check if the server already has the same name file.
+[2025-04-18 07:36:59][notice]Creating upload session.
+[2025-04-18 07:37:00][notice]get upload id success:{"result":"success","upload_id":14274601852}
+[2025-04-18 07:37:00][notice]Ready to start uploading files.
+[2025-04-18 07:37:05][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 3.00 MB speed:524.29kb/s
+[2025-04-18 07:37:10][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 9.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:15][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 15.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:20][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 21.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:25][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 27.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:31][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 33.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:36][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 39.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:42][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 45.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:47][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 51.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:52][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 57.00 MB speed:1258.29kb/s
+[2025-04-18 07:37:58][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 63.00 MB speed:1048.58kb/s
+[2025-04-18 07:38:03][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 69.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:08][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 75.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:13][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 81.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:18][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 87.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:23][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 93.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:28][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:34][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:1048.58kb/s
+[2025-04-18 07:38:39][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:44][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 117.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:49][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 123.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:54][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 129.00 MB speed:1258.29kb/s
+[2025-04-18 07:38:59][error]Task timed out.
+[2025-04-18 07:39:12][notice]Start backing up.
+[2025-04-18 07:39:12][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.23 MB memory_get_peak_usage:12.92 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:39:13][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:39:13][notice]Check if the server already has the same name file.
+[2025-04-18 07:39:13][notice]Creating upload session.
+[2025-04-18 07:39:14][notice]get upload id success:{"result":"success","upload_id":14274606795}
+[2025-04-18 07:39:14][notice]Ready to start uploading files.
+[2025-04-18 07:39:19][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 3.00 MB speed:524.29kb/s
+[2025-04-18 07:39:24][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 9.00 MB speed:1258.29kb/s
+[2025-04-18 07:39:29][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 15.00 MB speed:1258.29kb/s
+[2025-04-18 07:39:34][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 21.00 MB speed:1258.29kb/s
+[2025-04-18 07:39:39][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 27.00 MB speed:1258.29kb/s
+[2025-04-18 07:39:45][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 33.00 MB speed:1048.58kb/s
+[2025-04-18 07:39:50][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 39.00 MB speed:1258.29kb/s
+[2025-04-18 07:39:55][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 45.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:01][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 51.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:06][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 57.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:11][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 63.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:16][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 69.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:22][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 75.00 MB speed:1048.58kb/s
+[2025-04-18 07:40:27][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 81.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:32][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 87.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:37][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 93.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:42][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:47][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:52][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:1258.29kb/s
+[2025-04-18 07:40:57][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 117.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:02][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 123.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:08][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 129.00 MB speed:1048.58kb/s
+[2025-04-18 07:41:12][error]Task timed out.
+[2025-04-18 07:41:22][notice]Start backing up.
+[2025-04-18 07:41:22][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.34 MB memory_get_peak_usage:13.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:41:23][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:41:23][notice]Check if the server already has the same name file.
+[2025-04-18 07:41:24][notice]Creating upload session.
+[2025-04-18 07:41:24][notice]get upload id success:{"result":"success","upload_id":14274612299}
+[2025-04-18 07:41:24][notice]Ready to start uploading files.
+[2025-04-18 07:41:27][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 0.00 B speed:0kb/s
+[2025-04-18 07:41:32][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 6.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:37][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 12.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:42][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 18.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:47][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 24.00 MB speed:1258.29kb/s
+[2025-04-18 07:41:53][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 30.00 MB speed:1048.58kb/s
+[2025-04-18 07:41:58][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 36.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:03][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 42.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:09][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 48.00 MB speed:1048.58kb/s
+[2025-04-18 07:42:14][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 54.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:19][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 60.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:24][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 66.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:29][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 72.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:34][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 78.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:39][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 84.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:44][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 90.00 MB speed:1258.29kb/s
+[2025-04-18 07:42:50][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 96.00 MB speed:1048.58kb/s
+[2025-04-18 07:42:54][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:786.43kb/s
+[2025-04-18 07:43:02][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 102.00 MB speed:393.22kb/s
+[2025-04-18 07:43:09][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:449.39kb/s
+[2025-04-18 07:43:14][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 108.00 MB speed:629.15kb/s
+[2025-04-18 07:43:18][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:786.43kb/s
+[2025-04-18 07:43:23][error]Task timed out.
+[2025-04-18 07:43:35][notice]Start backing up.
+[2025-04-18 07:43:35][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.23 MB memory_get_peak_usage:12.92 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:43:36][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:43:36][notice]Check if the server already has the same name file.
+[2025-04-18 07:43:36][notice]Creating upload session.
+[2025-04-18 07:43:37][notice]get upload id success:{"result":"success","upload_id":14274617697}
+[2025-04-18 07:43:37][notice]Ready to start uploading files.
+[2025-04-18 07:43:42][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 3.00 MB speed:524.29kb/s
+[2025-04-18 07:43:47][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 9.00 MB speed:1258.29kb/s
+[2025-04-18 07:43:53][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 15.00 MB speed:1048.58kb/s
+[2025-04-18 07:43:58][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 21.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:04][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 27.00 MB speed:1048.58kb/s
+[2025-04-18 07:44:09][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 33.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:14][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 39.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:19][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 45.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:24][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 51.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:29][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 57.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:34][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 63.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:40][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 69.00 MB speed:1048.58kb/s
+[2025-04-18 07:44:45][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 75.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:50][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 81.00 MB speed:1258.29kb/s
+[2025-04-18 07:44:55][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 87.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:00][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 93.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:05][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:10][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:15][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:20][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 117.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:25][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 123.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:30][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 129.00 MB speed:1258.29kb/s
+[2025-04-18 07:45:36][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 135.00 MB speed:1048.58kb/s
+[2025-04-18 07:45:36][error]Task timed out.
+[2025-04-18 07:45:46][notice]Start backing up.
+[2025-04-18 07:45:46][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.34 MB memory_get_peak_usage:13.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:45:47][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:45:47][notice]Check if the server already has the same name file.
+[2025-04-18 07:45:47][notice]Creating upload session.
+[2025-04-18 07:45:48][notice]get upload id success:{"result":"success","upload_id":14274623126}
+[2025-04-18 07:45:48][notice]Ready to start uploading files.
+[2025-04-18 07:45:53][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 3.00 MB speed:524.29kb/s
+[2025-04-18 07:45:58][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 9.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:03][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 15.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:08][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 21.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:13][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 27.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:18][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 33.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:24][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 39.00 MB speed:1048.58kb/s
+[2025-04-18 07:46:29][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 45.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:34][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 51.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:40][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 57.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:45][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 63.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:50][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 69.00 MB speed:1258.29kb/s
+[2025-04-18 07:46:55][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 75.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:01][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 81.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:06][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 87.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:11][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 93.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:16][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:22][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:1258.29kb/s
+[2025-04-18 07:47:28][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:1048.58kb/s
+[2025-04-18 07:47:36][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 117.00 MB speed:786.43kb/s
+[2025-04-18 07:47:42][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 123.00 MB speed:1048.58kb/s
+[2025-04-18 07:47:46][error]Task timed out.
+[2025-04-18 07:48:03][notice]Start backing up.
+[2025-04-18 07:48:03][notice]server info fcgi:Off max execution time: 300 wp version:6.7.2 php version:8.3.16 db version:10.11.10 php ini:safe_mode: memory_limit:256M memory_get_usage:12.23 MB memory_get_peak_usage:12.92 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-04-18 07:48:04][notice]Start uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip
+[2025-04-18 07:48:04][notice]Check if the server already has the same name file.
+[2025-04-18 07:48:04][notice]Creating upload session.
+[2025-04-18 07:48:05][notice]get upload id success:{"result":"success","upload_id":14274628872}
+[2025-04-18 07:48:05][notice]Ready to start uploading files.
+[2025-04-18 07:48:10][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 3.00 MB speed:524.29kb/s
+[2025-04-18 07:48:15][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 9.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:20][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 15.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:26][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 21.00 MB speed:1048.58kb/s
+[2025-04-18 07:48:31][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 27.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:36][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 33.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:43][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 39.00 MB speed:898.78kb/s
+[2025-04-18 07:48:48][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 45.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:53][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 51.00 MB speed:1258.29kb/s
+[2025-04-18 07:48:58][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 57.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:03][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 63.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:08][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 69.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:13][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 75.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:19][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 81.00 MB speed:1048.58kb/s
+[2025-04-18 07:49:25][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 87.00 MB speed:1048.58kb/s
+[2025-04-18 07:49:30][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 93.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:35][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 99.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:40][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 105.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:45][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 111.00 MB speed:1258.29kb/s
+[2025-04-18 07:49:51][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 117.00 MB speed:1048.58kb/s
+[2025-04-18 07:49:56][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 123.00 MB speed:1258.29kb/s
+[2025-04-18 07:50:01][notice]Uploading futeboleua.com.br_wpvivid-3a7229c6267f8_2025-04-18-07-32_backup_all.part002.zip Total size: 158.98 MB Uploaded: 129.00 MB speed:1258.29kb/s
+[2025-04-18 07:50:04][error]Backup the file ends with an error Too many resumption attempts.
+[2025-04-18 07:50:04][error]Too many resumption attempts.

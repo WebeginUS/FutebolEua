@@ -1,0 +1,2 @@
+[2024-12-30 22:36:20][error]Backup the file ends with an error Too many resumption attempts.
+[2024-12-30 22:36:20][error]Too many resumption attempts.
